@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#211f1b">
+    <meta name="description" content="Explore sleep around the world through findings from Emily Badin’s lecture The Evolution of Sleep 3: Cultural Differences.">
+    <title>Sleep Around the World</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%2328251f' stroke='%23bc9253'/%3E%3Cpath d='M18 7.5a9 9 0 1 0 6.4 12.7A8.4 8.4 0 0 1 18 7.5Z' fill='%23edbc70'/%3E%3Cpath d='M23 8v6m-3-3h6' stroke='%23edbc70' stroke-linecap='round'/%3E%3C/svg%3E">
+    <link rel="stylesheet" href="./src/styles.css">
+    <script type="module" src="./src/main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#explore">Skip to the atlas</a>
+
+    <header class="masthead">
+      <div class="page-width masthead-inner">
+        <h1 class="wordmark">
+          <svg viewBox="0 0 32 32" width="32" height="32" fill="none" aria-hidden="true">
+            <circle cx="16" cy="16" r="15" stroke="currentColor" opacity=".45"/>
+            <path d="M18 7.5a9 9 0 1 0 6.4 12.7A8.4 8.4 0 0 1 18 7.5Z" fill="currentColor"/>
+            <path d="M23 8v6m-3-3h6" stroke="currentColor" stroke-linecap="round"/>
+          </svg>
+          <span>Sleep <em>Around the World</em></span>
+        </h1>
+        <nav class="site-nav" aria-label="Page navigation">
+          <a href="#sources">Sources <svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="m4 4 8 8m0-5v5H7" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page-width">
+      <section id="explore" class="atlas" aria-labelledby="atlas-title" tabindex="-1">
+        <h2 id="atlas-title" class="visually-hidden">Explore locations</h2>
+        <div class="atlas-toolbar">
+          <div class="topic-filters" id="topic-filters" role="group" aria-label="Filter by topic"></div>
+          <div class="atlas-actions">
+            <button class="global-button" id="global-button" type="button" aria-pressed="false" aria-controls="story-panel">
+              <svg viewBox="0 0 20 20" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true">
+                <circle cx="10" cy="10" r="7.5"/>
+                <ellipse cx="10" cy="10" rx="3.25" ry="7.5"/>
+                <path d="M2.5 10h15"/>
+              </svg>
+              <span>Global climate story</span>
+              <svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true">
+                <path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+              <div class="view-controls" role="group" aria-label="Atlas view">
+                <button type="button" data-view="map" aria-pressed="true" aria-controls="map-view">
+                  <svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">
+                    <path d="M1.8 4.6 5.9 2.8l4.2 1.8 4.1-1.8v8.6l-4.1 1.8-4.2-1.8-4.1 1.8zM5.9 2.8v8.6m4.2-6.8v8.6" stroke-linejoin="round"/>
+                  </svg>
+                  Map
+                </button>
+                <button type="button" data-view="list" aria-pressed="false" aria-controls="list-view">
+                  <svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+                    <path d="M6 4h7m-7 4h7m-7 4h7M3 4h.1M3 8h.1M3 12h.1" stroke-linecap="round"/>
+                  </svg>
+                  Location list
+                </button>
+              </div>
+          </div>
+        </div>
+
+        <div class="atlas-layout">
+          <div class="atlas-browser">
+            <div class="map-view" id="map-view">
+              <div class="map-viewport" id="map-viewport" tabindex="0" role="region" aria-label="Interactive world map" aria-describedby="map-instruction">
+                <div class="map-plane">
+                  <div class="map-stage" id="map-stage">
+                    <img class="world-image" src="./world.svg" width="1000" height="430" alt="">
+                    <svg class="map-grid" viewBox="0 0 1000 430" fill="none" aria-hidden="true">
+                      <path class="minor-grid" d="M83.33 0v430m83.34-430v430M250 0v430m83.33-430v430m83.34-430v430M583.33 0v430m83.34-430v430M750 0v430m83.33-430v430m83.34-430v430M0 74.14h1000M0 163.1h1000M0 341.03h1000M0 430h1000"/>
+                      <path class="major-grid" d="M0 252.07h1000M500 0v430"/>
+                      <g class="map-coordinates">
+                        <text x="8" y="69">60°N</text>
+                        <text x="8" y="157">30°N</text>
+                        <text x="8" y="246">0°</text>
+                        <text x="8" y="335">30°S</text>
+                      </g>
+                    </svg>
+                    <div class="map-markers" id="map-markers"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="map-tools" role="group" aria-label="Map controls">
+                <button type="button" data-map-control="out" aria-label="Zoom out" title="Zoom out"><svg viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 10h10" stroke-linecap="round"/></svg></button>
+                <button type="button" data-map-control="in" aria-label="Zoom in" title="Zoom in"><svg viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 10h10m-5-5v10" stroke-linecap="round"/></svg></button>
+                <button type="button" data-map-control="fit" aria-label="Fit world map" title="Fit world map">
+                  <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true">
+                    <path d="M7 3H3v4m10-4h4v4M3 13v4h4m10-4v4h-4" stroke-linecap="round" stroke-linejoin="round"/>
+                    <circle cx="10" cy="10" r="3"/>
+                  </svg>
+                  World
+                </button>
+              </div>
+            </div>
+            <div class="list-view" id="list-view" hidden>
+              <ul class="location-list" id="location-list" aria-label="Locations with sleep stories"></ul>
+            </div>
+            <div class="map-footer">
+              <span id="map-instruction"><span class="legend-dot" aria-hidden="true"></span>Select a dot to read a story.</span>
+              <span id="location-count" class="location-count"></span>
+            </div>
+          </div>
+          <section id="story-panel" class="story-panel" role="region" aria-labelledby="story-heading" tabindex="0" hidden></section>
+        </div>
+        <p class="visually-hidden" id="atlas-status" role="status"></p>
+        <noscript><p>Enable JavaScript to explore the map and read the stories.</p></noscript>
+      </section>
+
+      <section class="sources" id="sources" aria-labelledby="sources-title">
+        <h2 id="sources-title">Sources &amp; interpretation</h2>
+        <div class="sources-content">
+          <p>The stories draw on <cite>The Evolution of Sleep 3: Cultural Differences</cite> by Emily Badin, PsyD.</p>
+          <p>Findings describe the people and periods studied. Associations alone cannot establish what causes differences in sleep.</p>
+        </div>
+        <details class="source-archive">
+          <summary>Full references by place</summary>
+          <ul class="source-list" id="source-list" aria-label="Lecture and study references by location"></ul>
+        </details>
+        <p class="map-attribution">Map geography <span id="map-attribution"></span></p>
+      </section>
+    </main>
+  </body>
+</html>
