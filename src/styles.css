@@ -820,8 +820,11 @@ body, .masthead { color: var(--text); background: var(--background); }
   box-shadow: 0 0 0 4px #f1c36a30, 0 0 15px #f1c36a88;
 }
 .map-tools { border-radius: 4px; }
-.map-tools button { color: #edf0e8; }
-.map-tools button + button { border-left-color: #536359; }
+.map-tools { border-color: #b6b8ad; background: #fffdf8; }
+.map-tools button { color: #343a33; }
+.map-tools button + button { border-left-color: #d4d2c9; }
+.map-tools svg { color: #81482b; }
+.map-tools button:disabled { opacity: .52; }
 .map-footer { color: #50584e; }
 .story-panel { border-radius: 4px; background: #fffdf8; }
 .story-panel .story-region, .story-panel .story-detail dt { color: #5e665d; }
