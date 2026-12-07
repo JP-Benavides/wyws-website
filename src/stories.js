@@ -5,10 +5,6 @@ export const topics = [
   { id: 'climate', label: 'Climate' },
 ];
 
-const durationSource = 'Cross-country sleep duration comparison';
-const durationSourceNote = 'The lecture gives no sample details or collection dates for these figures.';
-const olderAdultSource = 'Sleep quality at Health and Demographic Surveillance System sites';
-const familySource = 'Cross-cultural survey of infant and toddler sleep';
 const olderAdultPopulation = 'Adults aged 50 and older. Across all eight study sites, the sample included 24,434 women and 19,501 men.';
 const familyPopulation = 'Online survey of parents of 29,287 infants and toddlers across all participating locations.';
 const comparisonCountries = 'Australia, Canada, New Zealand, the UK and the US';
@@ -27,9 +23,6 @@ export const stories = [
     context: 'Of the 14 countries compared, Japan had the shortest reported sleep time. Korea was next at 7 hours and 50 minutes.',
     interpretation: 'The gap between Japan and Australia was 77 minutes. A single cross-country average would hide how far apart the two figures were.',
     population: '',
-    source: durationSource,
-    sourceNote: durationSourceNote,
-    slides: '5',
   },
   {
     id: 'australia',
@@ -44,9 +37,6 @@ export const stories = [
     context: 'Australia had the longest reported sleep time. The next figure was 8 hours and 28 minutes for Poland.',
     interpretation: 'Finland and the United States were just one minute behind Poland. All four countries clustered around eight and a half hours, even with Australia in first place.',
     population: '',
-    source: durationSource,
-    sourceNote: durationSourceNote,
-    slides: '5',
   },
   {
     id: 'bangladesh',
@@ -61,8 +51,6 @@ export const stories = [
     context: 'At the Bangladeshi study site, 23.6% of older men rated their sleep poorly. The share among older women was almost twice as high.',
     interpretation: 'A single percentage for the site would blur a gap of more than 20 percentage points between women and men in the same community.',
     population: olderAdultPopulation,
-    source: olderAdultSource,
-    slides: '15',
   },
   {
     id: 'brazil',
@@ -77,8 +65,6 @@ export const stories = [
     context: 'Another 22.1% of Brazilian respondents fell in the survey’s “sleepy” category.',
     interpretation: 'Daytime sleepiness describes how alert someone feels while awake. It answers a different question from how many hours they slept.',
     population: 'Brazilian respondents in a survey that included several countries.',
-    source: 'Soldatos, Allaert, Ohta & Dikeos (2005)',
-    slides: '14',
   },
   {
     id: 'canada',
@@ -93,9 +79,6 @@ export const stories = [
     context: 'Canada’s figure was three minutes below Mexico’s and six minutes above the figures for Germany and Italy.',
     interpretation: 'Interpreting a six-minute gap depends on knowing how sleep was measured and who was counted.',
     population: '',
-    source: durationSource,
-    sourceNote: durationSourceNote,
-    slides: '5',
   },
   {
     id: 'china',
@@ -110,8 +93,6 @@ export const stories = [
     context: `In the regional comparison, China was part of the predominantly Asian study group. Bedtimes at ages 0–2 months were similar between that group and the group from ${comparisonCountries}. Later bedtimes in the predominantly Asian group appeared in every older age band.`,
     interpretation: 'How old the children were changed what the comparison showed. Combining babies and toddlers into a single bedtime would hide when the difference appeared.',
     population: familyPopulation,
-    source: familySource,
-    slides: '17–19',
   },
   {
     id: 'ghana',
@@ -126,8 +107,6 @@ export const stories = [
     context: 'At the Ghanaian site, 8.3% of older men reported poor sleep quality, 2.8 percentage points below the figure among older women.',
     interpretation: 'The gap was far smaller than at the site in Bangladesh. The difference between women and men varied depending on which community researchers sampled.',
     population: olderAdultPopulation,
-    source: olderAdultSource,
-    slides: '15',
   },
   {
     id: 'mexico',
@@ -142,9 +121,6 @@ export const stories = [
     context: 'Canada was three minutes below Mexico, and the United Kingdom was two minutes above it.',
     interpretation: 'Similar hours say little about whether people fall asleep at the same time. Two groups can get about as much sleep on very different schedules.',
     population: '',
-    source: durationSource,
-    sourceNote: durationSourceNote,
-    slides: '5',
   },
   {
     id: 'new-zealand',
@@ -159,9 +135,6 @@ export const stories = [
     context: 'Parents in the New Zealand sample reported about 1.7 hours more total sleep than parents in the Japanese sample.',
     interpretation: 'Total sleep includes nights and naps. To see where that extra time came from, you’d need to look at those parts of the day separately.',
     population: familyPopulation,
-    source: familySource,
-    sourceNote: 'The hour figures are approximate readings from the survey figure.',
-    slides: '17',
   },
   {
     id: 'norway',
@@ -176,9 +149,6 @@ export const stories = [
     context: 'Sweden came in at 8 hours and 6 minutes, while Japan came in 49 minutes below Norway.',
     interpretation: 'If you looked only at Norway and Sweden, sleep durations would seem almost identical. Adding Japan widens the range to 52 minutes across just three countries.',
     population: '',
-    source: durationSource,
-    sourceNote: durationSourceNote,
-    slides: '5',
   },
   {
     id: 'philippines',
@@ -193,9 +163,6 @@ export const stories = [
     context: `The Philippines was part of the predominantly Asian group in the regional comparison. Room-sharing stayed common into toddlerhood in that group and declined with age in the group from ${comparisonCountries}.`,
     interpretation: 'Room-sharing counts children who sleep in the same room as a parent. That can include a separate crib or bed. Rates of bed-sharing measure a different arrangement.',
     population: familyPopulation,
-    source: familySource,
-    sourceNote: 'Room-sharing percentages are approximate readings from the survey figure. Bed-sharing is discussed separately.',
-    slides: '17–22',
   },
   {
     id: 'south-africa',
@@ -210,8 +177,6 @@ export const stories = [
     context: 'At the South African study site, 27.2% of older men reported poor sleep quality. The figures for both women and men were higher than in the Ghanaian site in the same study.',
     interpretation: 'The two sites give different accounts of how well older adults felt they slept. A figure for one community can miss that variation across communities.',
     population: olderAdultPopulation,
-    source: olderAdultSource,
-    slides: '15',
   },
   {
     id: 'thailand',
@@ -226,8 +191,6 @@ export const stories = [
     context: `Thailand was part of the predominantly Asian group in the regional comparison. At 24–36 months, children in that group took more naps on average than children in the group from ${comparisonCountries}.`,
     interpretation: 'Age mattered in both groups. A comparison of nap counts depends on putting children of similar ages side by side.',
     population: familyPopulation,
-    source: familySource,
-    slides: '17–18',
   },
   {
     id: 'united-kingdom',
@@ -242,9 +205,6 @@ export const stories = [
     context: 'The school replaced its 8:50 a.m. start for two years. By the second year, absences fell below the national average, then rose above it after the school returned to 8:50 a.m. Academic performance rose above predicted levels during the trial.',
     interpretation: 'The same school tried both schedules, so researchers could follow changes in attendance at one site. To see how much more sleep students got, researchers would need to record when they slept.',
     population: 'Students at one school in England.',
-    source: 'Kelley et al. (2017)',
-    sourceUrl: 'https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2017.00588/full',
-    slides: '12',
   },
   {
     id: 'united-states',
@@ -259,9 +219,6 @@ export const stories = [
     context: 'Teens in the darkest areas reported the longest weeknight sleep. Teens in areas with more outdoor light reported going to bed later, and higher exposure was more common among teens from lower-income families.',
     interpretation: 'The survey links weeknight sleep with something outside a teen’s bedroom. Neighborhood lighting is one part of the sleep environment that can differ by family income.',
     population: 'Adolescents who participated in a U.S. survey.',
-    source: 'Paksarian et al. (2020)',
-    sourceUrl: 'https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2767698',
-    slides: '6–7',
   },
 ];
 
@@ -276,9 +233,4 @@ export const globalStory = {
   context: 'Researchers found more disruption during hotter months and among older adults and people with lower incomes. They often found a closer link between sleep and the temperature in a bedroom than the temperature outdoors.',
   interpretation: 'Temperature varies from one home to another. An outdoor reading alone can miss the heat someone experiences while trying to sleep.',
   population: 'Studies from multiple countries.',
-  source: 'Chevance et al. (2024)',
-  sourceNote: 'The geographic figure counts studies by location. The color scale represents study counts.',
-  slides: '23–25',
 };
-
-export const geographyAttribution = 'Natural Earth · 1:110m Admin 0 country boundaries (public domain)';
