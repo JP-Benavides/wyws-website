@@ -1,4 +1,5 @@
 import { researchQuestions } from './research-stories.js';
+import { countryResearchQuestions } from './country-research-stories.js';
 
 export const questions = [
   { id: 'japan', country: 'JPN', fact: 'At 7 hours and 14 minutes, people here had the shortest reported sleep time in a comparison of 14 countries.' },
@@ -16,4 +17,5 @@ export const questions = [
   { id: 'united-kingdom', country: 'GBR', fact: 'One school here moved its start time from 8:50 a.m. to 10 a.m. for two years. By the second year, absences were below the national average.' },
   { id: 'united-states', country: 'USA', fact: 'A study of 10,123 adolescents in this country linked brighter outdoor lighting with later bedtimes. Teens in the darkest areas reported the longest weeknight sleep.' },
   ...researchQuestions,
+  ...countryResearchQuestions,
 ];

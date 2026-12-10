@@ -1,4 +1,5 @@
 import { researchStories } from './research-stories.js';
+import { countryResearchStories } from './country-research-stories.js';
 
 export const topics = [
   { id: 'duration', label: 'Sleep duration & quality' },
@@ -67,6 +68,15 @@ export const stories = [
     context: 'Italy and Germany each reported 8 hours and 12 minutes of sleep, six minutes below Canada and nine minutes below Mexico.',
     interpretation: 'Matching averages can hide differences in bedtime, regularity and daytime alertness. The figure compares duration, not every part of sleep.',
     population: '',
+    additionalFindings: [{
+      topic: 'schedules',
+      headline: 'Later high-school starts were linked with stronger academic performance',
+      metric: '9:40 a.m.',
+      metricLabel: 'later start compared with the standard 8:00 a.m. start',
+      context: 'A pandemic-era natural experiment followed 232 first- and second-year students and 39 final-year students. Later starts were associated with better scientific-subject performance in the larger group and better overall performance in the final-year group. Researchers found no significant start-time effect on attendance.',
+      interpretation: 'The findings connect school timing with academic outcomes in two student groups, but the observational design cannot prove that the later start alone caused the improvement.',
+      population: 'Students from participating Italian high schools during a pandemic-era natural experiment.',
+    }],
   },
   {
     id: 'sweden',
@@ -123,6 +133,15 @@ export const stories = [
     context: 'Another 22.1% of Brazilian respondents fell in the survey’s “sleepy” category.',
     interpretation: 'Daytime sleepiness describes how alert someone feels while awake. It answers a different question from how many hours they slept.',
     population: 'Brazilian respondents in a survey that included several countries.',
+    additionalFindings: [{
+      topic: 'schedules',
+      headline: 'A one-hour-later school start gave students more sleep',
+      metric: '+48 min',
+      metricLabel: 'difference in mean wake time during the later-start week',
+      context: 'One private high school moved its start from 7:30 to 8:30 a.m. for one week. The 38 students who completed the study woke at 7:42 instead of 6:54 on average. Sleep onset did not change significantly, so sleep duration increased; sleepiness and mood also improved.',
+      interpretation: 'Following the same students across schedules strengthens the comparison. The small sample from one socioeconomically advantaged private school does not represent every Brazilian student.',
+      population: 'Thirty-eight adolescents who completed a three-week actigraphy study at one private high school.',
+    }],
   },
   {
     id: 'canada',
@@ -207,6 +226,15 @@ export const stories = [
     context: 'Sweden came in at 8 hours and 6 minutes, while Japan came in 49 minutes below Norway.',
     interpretation: 'If you looked only at Norway and Sweden, sleep durations would seem almost identical. Adding Japan widens the range to 52 minutes across just three countries.',
     population: '',
+    additionalFindings: [{
+      topic: 'duration',
+      headline: 'Extreme daylight produced little change in sleep duration',
+      metric: '21,083',
+      metricLabel: 'Tromsø Study participants at approximately 69° north',
+      context: 'Researchers found no seasonal or monthly effect on sleep duration despite polar night and midnight sun. Sleep-onset latency was slightly longer in winter, but the difference was small. Winter insomnia was more common among men but not women.',
+      interpretation: 'The results challenge the assumption that extreme daylight must produce large seasonal changes in sleep. They apply to adults aged 40 and older in Tromsø; modern artificial light was proposed as one possible explanation, not established as the cause.',
+      population: 'Population-based Tromsø Study participants aged 40 and older in Northern Norway.',
+    }],
   },
   {
     id: 'philippines',
@@ -279,6 +307,7 @@ export const stories = [
     population: 'Adolescents who participated in a U.S. survey.',
   },
   ...researchStories,
+  ...countryResearchStories,
 ];
 
 export const globalStory = {

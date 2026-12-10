@@ -15,7 +15,7 @@ The paper includes 226,187 adult Oura users and 54,769,523 nights, 4 January 202
 - Ireland: Figure 2 (printed p. 158 / PDF p. 4) places Ireland first in model-estimated weekday sleep duration. Describe the highest point estimate, not statistical superiority over each other country. No minute value read from the axis.
 - South Korea: Figure 5 (printed p. 160 / PDF p. 6) shows the highest point estimate of weekday total-sleep-time variability, followed by Japan. Variability is standard deviation across 4–5 weekday nights, then averaged across weeks (Methods, PDF p. 3); it is not a country-wide range or mean sleep duration.
 
-The six new stories and questions reuse existing rendering, topic filters, pin placement, and border scoring. Original slide-derived stories remain intact. The atlas now contains 21 locations; the single-question game draws from 18 eligible facts. The footer keeps two compact publication-title credits.
+The six source-specific stories and questions reuse existing rendering, topic filters, pin placement, and border scoring. Original slide-derived stories remain intact. The footer includes a compact publication-title credit.
 
 ## Verification
 Nine unit tests, JavaScript syntax checks, production build and diff whitespace checks pass. Production browser checks passed at 1440×1000 and 390×844, with no page errors or horizontal overflow. For each of the six additions, checked its location-list story, study-population wording, selection as a game question, revealed answer, and 5,000-point score for an inland pin. The footer DOI link was checked in the DOM. Existing single-question Play/Retry, Explore filters, climate story and failed-map retry checks also pass.

@@ -39,12 +39,20 @@ function escapeHTML(value) {
   })[character]);
 }
 
+function storyTopicIds(story) {
+  return [...new Set([story.topic, ...(story.additionalFindings ?? []).map(finding => finding.topic)])];
+}
+
+function storyTopicLabel(story) {
+  return storyTopicIds(story).map(id => topicLabels.get(id) ?? id).join(' · ');
+}
+
 function storyLabel(story) {
-  return `${story.location} — ${topicLabels.get(story.topic) ?? story.topic}`;
+  return `${story.location} — ${storyTopicLabel(story)}`;
 }
 
 function filteredStories() {
-  return activeTopic === 'all' ? stories : stories.filter(story => story.topic === activeTopic);
+  return activeTopic === 'all' ? stories : stories.filter(story => storyTopicIds(story).includes(activeTopic));
 }
 
 function markerMarkup(story) {
@@ -124,7 +132,7 @@ function listMarkup(story) {
         <span class="list-indicator" aria-hidden="true"></span>
         <span>
           <strong>${escapeHTML(story.location)}</strong>
-          <small>${escapeHTML(topicLabels.get(story.topic))}</small>
+          <small>${escapeHTML(storyTopicLabel(story))}</small>
         </span>
         ${arrowIcon}
       </button>
@@ -155,6 +163,29 @@ function renderView() {
   else renderInstruction();
 }
 
+function findingMarkup(finding) {
+  const population = finding.population && !/^slide\b/i.test(finding.population)
+    ? `<div class="story-detail"><p class="story-scope">${escapeHTML(finding.population)}</p></div>`
+    : '';
+  const interpretation = finding.interpretation
+    ? `<div class="story-interpretation"><h4>Why it matters</h4><p>${escapeHTML(finding.interpretation)}</p></div>`
+    : '';
+  return `
+    <div class="story-additional">
+      <p class="story-finding-topic">${escapeHTML(topicLabels.get(finding.topic) ?? finding.topic)}</p>
+      <div class="story-metric">
+        <strong>${escapeHTML(finding.metric)}</strong>
+        <span>${escapeHTML(finding.metricLabel)}</span>
+      </div>
+      <div class="story-finding">
+        <h4>${escapeHTML(finding.headline)}</h4>
+        <p>${escapeHTML(finding.context)}</p>
+      </div>
+      ${interpretation}
+      ${population}
+    </div>`;
+}
+
 function renderStory() {
   const story = storyById.get(selectedId);
 
@@ -168,13 +199,14 @@ function renderStory() {
     return;
   }
 
-  const label = topicLabels.get(story.topic) ?? story.topic;
+  const label = storyTopicLabel(story);
   const population = story.population && !/^slide\b/i.test(story.population)
     ? `<p class="story-scope">${escapeHTML(story.population)}</p>`
     : '';
   const interpretation = story.interpretation
     ? `<div class="story-interpretation"><h4>Why it matters</h4><p>${escapeHTML(story.interpretation)}</p></div>`
     : '';
+  const additionalFindings = (story.additionalFindings ?? []).map(findingMarkup).join('');
 
   storyPanel.innerHTML = `
     <div class="story-content">
@@ -193,6 +225,7 @@ function renderStory() {
       </div>
       ${interpretation}
       ${population ? `<div class="story-detail">${population}</div>` : ''}
+      ${additionalFindings}
     </div>`;
 }
 

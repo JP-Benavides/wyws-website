@@ -48,12 +48,14 @@ test('empty deck is complete; invalid coordinates and geometry cannot score', ()
   assert.equal(game.submit([5, 5], []), null);
 });
 test('questions are unique country-specific facts with existing stories', () => {
-  assert.equal(questions.length, 20);
-  assert.equal(stories.length, 25);
+  assert.equal(questions.length, 25);
+  assert.equal(stories.length, 27);
   assert.equal(new Set(questions.map(q => q.id)).size, questions.length);
   for (const q of questions) {
-    const story = stories.find(s => s.id === q.id);
+    const story = stories.find(s => s.id === (q.storyId ?? q.id));
     assert.ok(story);
+    const finding = Number.isInteger(q.findingIndex) ? story.additionalFindings?.[q.findingIndex] : story;
+    assert.ok(finding);
     assert.ok(q.fact.length > 40);
     assert.ok(!q.fact.toLowerCase().includes(story.location.toLowerCase()));
     assert.match(q.country, /^[A-Z]{3}$/);
@@ -65,7 +67,7 @@ test('every answer has usable map geometry and an inland point earns full marks'
   const { readFile } = await import('node:fs/promises');
   const { parseMapRings } = await import('../src/game-rules.js');
   const map = await readFile(new URL('../public/world.svg', import.meta.url), 'utf8');
-  const points = { JPN: [138, 36], AUS: [134, -25], BGD: [90, 24], BRA: [-48, -16], CAN: [-106, 56], GHA: [-1, 8], MEX: [-102, 23], NZL: [175, -39], NOR: [9, 61], ZAF: [25, -29], GBR: [-1, 52], USA: [-98, 39], FIN: [26, 64], SVK: [19, 49], IND: [79, 22], ARE: [54, 24], IRL: [-8, 53], KOR: [128, 36], SWE: [17, 62], POL: [19, 52] };
+  const points = { JPN: [138, 36], AUS: [134, -25], BGD: [90, 24], BRA: [-48, -16], CAN: [-106, 56], GHA: [-1, 8], MEX: [-102, 23], NZL: [175, -39], NOR: [9, 61], ZAF: [25, -29], GBR: [-1, 52], USA: [-98, 39], FIN: [26, 64], SVK: [19, 49], IND: [79, 22], ARE: [54, 24], IRL: [-8, 53], KOR: [128, 36], SWE: [17, 62], POL: [19, 52], HRV: [16, 45.8], ESP: [-4, 40], ITA: [12, 42] };
   for (const q of questions) {
     const path = map.match(new RegExp(`data-country="${q.country}" d="([^"]+)"`));
     assert.ok(path, q.country);
@@ -89,4 +91,37 @@ test('new research stories preserve the study scope and question-to-story links'
     assert.match(question.fact, /2021/);
   }
   assert.equal(stories.find(item => item.id === 'slovakia').metric, '87.37%');
+});
+
+test('five country studies keep their samples, extensions and question links', () => {
+  const croatia = stories.find(item => item.id === 'croatia');
+  const spain = stories.find(item => item.id === 'spain');
+  assert.match(croatia.population, /2,287/);
+  assert.match(croatia.population, /24 Croatian schools/);
+  assert.match(spain.population, /six weight-loss clinics/);
+  assert.match(spain.population, /not a national estimate/);
+
+  for (const [storyId, questionId] of [
+    ['brazil', 'brazil-later-start'],
+    ['italy', 'italy-later-start'],
+    ['norway', 'norway-polar-light'],
+  ]) {
+    const story = stories.find(item => item.id === storyId);
+    assert.equal(story.additionalFindings.length, 1);
+    const question = questions.find(item => item.id === questionId);
+    assert.equal(question.storyId, storyId);
+    assert.equal(question.findingIndex, 0);
+  }
+});
+
+test('source footer credits every added country study', async () => {
+  const { readFile } = await import('node:fs/promises');
+  const html = await readFile(new URL('../index.html', import.meta.url), 'utf8');
+  for (const doi of [
+    '10.3109/07420528.2013.821128',
+    '10.1002/oby.24173',
+    '10.1016/j.sleh.2022.04.002',
+    '10.2147/NSS.S437958',
+    '10.1080/07420528.2020.1845191',
+  ]) assert.ok(html.includes(doi), doi);
 });

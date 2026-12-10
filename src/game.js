@@ -32,6 +32,16 @@ const escapeHTML = value => String(value ?? '').replace(/[&<>"']/g, character =>
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
 })[character]);
 
+function storyForQuestion(question) {
+  return stories.find(item => item.id === (question.storyId ?? question.id));
+}
+
+function findingForQuestion(question, story) {
+  return Number.isInteger(question.findingIndex)
+    ? story.additionalFindings?.[question.findingIndex]
+    : story;
+}
+
 function setPhase(value) {
   phase = value;
   $('#game').dataset.phase = value;
@@ -54,8 +64,9 @@ function renderRound() {
   $('#map-state-label').textContent = 'Place your guess';
   $('#pin-status').textContent = 'No pin placed yet';
   const question = session.current;
-  const story = stories.find(item => item.id === question.id);
-  $('#clue-category').textContent = categoryLabels[story.topic];
+  const story = storyForQuestion(question);
+  const finding = findingForQuestion(question, story);
+  $('#clue-category').textContent = categoryLabels[finding.topic];
   $('#clue-text').textContent = question.fact;
 }
 
@@ -69,7 +80,7 @@ function renderMap() {
   const [x, y] = coordinates(guess);
   const unit = frame.width / Math.max(1, map.clientWidth);
   if (session.result) {
-    const story = stories.find(item => item.id === session.current.id);
+    const story = storyForQuestion(session.current);
     const [ax, ay] = coordinates([story.lon, story.lat]);
     // The line locates the answer; scoring itself uses the nearest border.
     if (Math.abs(x - ax) < 500) markers.append(svgElement('line', { x1: x, y1: y, x2: ax, y2: ay, class: 'answer-line', 'stroke-width': 2 * unit, 'stroke-dasharray': `${5 * unit} ${5 * unit}` }));
@@ -215,9 +226,10 @@ submit.addEventListener('click', () => {
   if (!guess || !svg || session.result || session.complete) return;
   const result = session.submit(guess, countryRings.get(session.current.country) || []);
   if (!result) return;
-  const story = stories.find(item => item.id === session.current.id);
-  const population = story.population
-    ? `<p class="overlay-population"><strong>Study population:</strong> ${escapeHTML(story.population)}</p>`
+  const story = storyForQuestion(session.current);
+  const finding = findingForQuestion(session.current, story);
+  const population = finding.population
+    ? `<p class="overlay-population"><strong>Study population:</strong> ${escapeHTML(finding.population)}</p>`
     : '';
   $('#result-content').innerHTML = `
     <p class="eyebrow">${result.distance === 0 ? 'A PERFECT GUESS' : 'THE ANSWER'}</p>
@@ -225,8 +237,8 @@ submit.addEventListener('click', () => {
     <div class="result-points">${format(result.score)}<span> / 5,000 pts</span></div>
     <p class="distance-result">${result.distance === 0 ? 'Inside the country. Right on target.' : `${result.distance < 1 ? 'Less than 1' : format(result.distance)} km from the nearest border.`}</p>
     <div class="overlay-learning">
-      <p class="overlay-story">${escapeHTML(story.context)}</p>
-      <p class="overlay-interpretation"><strong>Why it matters:</strong> ${escapeHTML(story.interpretation)}</p>
+      <p class="overlay-story">${escapeHTML(finding.context)}</p>
+      <p class="overlay-interpretation"><strong>Why it matters:</strong> ${escapeHTML(finding.interpretation)}</p>
       ${population}
     </div>`;
   $('#map-state-label').textContent = 'Guess locked';
