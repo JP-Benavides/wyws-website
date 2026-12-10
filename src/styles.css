@@ -317,3 +317,12 @@ body[data-mode='play'] .masthead-inner { min-height: 64px; }
   .game-overlay #result-content { border: 0; padding: 0; background: none; }
   .game-overlay .overlay-story { font-size: 13px; }
 }
+
+.site-sources {
+  border-top: 1px solid var(--line);
+  padding-block: var(--space-4) var(--space-6);
+  color: var(--secondary);
+  font-size: var(--type-small);
+  line-height: 1.6;
+}
+.site-sources cite { font-style: normal; }
