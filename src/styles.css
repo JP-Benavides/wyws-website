@@ -206,9 +206,10 @@ dialog .primary-button { margin-top: 24px; }
   .page-width { width: calc(100% - 32px); }
   .masthead-inner { min-height: 72px; gap: 16px; }
   .wordmark { font-size: 21px; gap: 8px; }
+  .wordmark > span:last-child { display: none; }
   .brand-symbol { width: 32px; height: 32px; }
-  .main-nav { gap: 16px; }
-  .main-nav button, .main-nav a { min-width: 44px; }
+  .main-nav { gap: 10px; }
+  .main-nav button, .main-nav a { min-width: 0; padding-inline: 2px; font-size: 11px; }
   .game-heading { padding: 28px 0 24px; gap: 12px; align-items: flex-start; }
   h1 { font-size: 32px; letter-spacing: -1.3px; margin-top: 8px; }
   .eyebrow { font-size: 10px; letter-spacing: 1.2px; }

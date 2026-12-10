@@ -1,6 +1,7 @@
 import { researchQuestions } from './research-stories.js';
 import { countryResearchQuestions } from './country-research-stories.js';
 import { southAmericaQuestions } from './south-america-stories.js';
+import { substanceQuestions } from './substance-stories.js';
 
 export const questions = [
   { id: 'japan', country: 'JPN', fact: 'At 7 hours and 14 minutes, people here had the shortest reported sleep time in a comparison of 14 countries.' },
@@ -20,4 +21,5 @@ export const questions = [
   ...researchQuestions,
   ...countryResearchQuestions,
   ...southAmericaQuestions,
+  ...substanceQuestions,
 ];

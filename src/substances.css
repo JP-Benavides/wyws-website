@@ -1,0 +1,102 @@
+.substances-page { background: var(--background); }
+.substances-page .masthead-inner { min-height: 64px; }
+.substances-main { width: min(1180px, calc(100% - 48px)); padding-block: 56px 72px; }
+.substances-main h2 { font-family: var(--display); font-size: clamp(26px, 3vw, 38px); line-height: 1.15; font-weight: 500; letter-spacing: -1.2px; }
+.substances-main h3 { font-size: 16px; line-height: 1.4; }
+.substances-main section + section { margin-top: 72px; }
+
+.substances-hero { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(280px, .65fr); gap: 48px; align-items: stretch; }
+.substances-hero > div:first-child { padding-block: 28px; }
+.substances-hero h1 { max-width: 760px; font-size: clamp(42px, 6vw, 76px); letter-spacing: -3.5px; }
+.substances-lede { max-width: 720px; margin-top: 24px; color: var(--secondary); font-size: 18px; line-height: 1.75; }
+.six-hour-stat { display: flex; flex-direction: column; justify-content: flex-end; min-height: 340px; padding: 32px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
+.six-hour-stat strong { margin-top: 16px; color: var(--accent); font-family: var(--display); font-size: clamp(58px, 7vw, 88px); font-weight: 500; line-height: .95; letter-spacing: -5px; }
+.six-hour-stat p { margin-top: 20px; font-size: 17px; line-height: 1.5; }
+.six-hour-stat small { margin-top: 16px; color: var(--secondary); font-size: 11px; line-height: 1.5; }
+
+.caffeine-clock { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: 48px; align-items: center; padding: 40px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
+.clock-copy h2 { margin-top: 10px; }
+.clock-copy > p:not(.eyebrow) { margin-top: 18px; color: var(--secondary); font-size: 14px; line-height: 1.75; }
+.study-boundary { margin-top: 22px; padding: 16px; border-left: 3px solid var(--accent); background: var(--background); color: var(--secondary); font-size: 12px; line-height: 1.65; }
+.study-boundary strong { color: var(--text); }
+.cutoff-tool { padding: 28px; border-radius: 6px; background: var(--background); }
+.tool-heading { display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; }
+.tool-heading h3 { margin-top: 6px; }
+#bedtime-output { color: var(--accent); font-family: var(--display); font-size: 32px; font-weight: 500; }
+#bedtime-range { width: 100%; margin-top: 36px; accent-color: var(--accent); cursor: pointer; }
+.time-scale { display: flex; justify-content: space-between; margin-top: 8px; color: var(--secondary); font-size: 9px; }
+.cutoff-result { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-top: 28px; padding-top: 20px; border-top: 1px solid var(--line); }
+.cutoff-result span { color: var(--secondary); font-size: 12px; }
+.cutoff-result strong { color: var(--accent); font-family: var(--display); font-size: 34px; font-weight: 500; }
+#cutoff-note { margin-top: 14px; color: var(--secondary); font-size: 10px; line-height: 1.55; }
+
+.alcohol-clock { padding: 48px; border-radius: 8px; background: var(--text); color: var(--surface); }
+.alcohol-heading { max-width: 760px; }
+.alcohol-heading .eyebrow, .alcohol-heading > p:last-child { color: var(--line); }
+.alcohol-heading h2 { margin-top: 10px; }
+.alcohol-heading > p:last-child { margin-top: 16px; font-size: 14px; line-height: 1.7; }
+.night-track { display: grid; grid-template-columns: 1fr 1fr; margin-top: 36px; border: 1px solid var(--secondary); border-radius: 6px; overflow: hidden; }
+.night-half { padding: 28px; }
+.night-half + .night-half { border-left: 1px solid var(--secondary); }
+.night-time { display: flex; justify-content: space-between; color: var(--line); font-size: 9px; letter-spacing: 1px; }
+.night-half > strong { display: block; margin-top: 24px; font-family: var(--display); font-size: 23px; font-weight: 500; }
+.night-half ul { display: grid; gap: 10px; margin: 20px 0 0; padding-left: 18px; color: var(--line); font-size: 12px; line-height: 1.5; }
+.first-half { background: #202b37; }
+.second-half { background: #17202a; }
+.dose-note { margin-top: 18px; color: var(--line); font-size: 11px; line-height: 1.6; }
+
+.energy-section { display: grid; grid-template-columns: minmax(280px, .65fr) minmax(0, 1.35fr); gap: 48px; align-items: center; }
+.energy-stat { display: flex; flex-direction: column; justify-content: flex-end; min-height: 300px; padding: 30px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
+.energy-stat strong { margin-top: 18px; color: var(--accent); font-family: var(--display); font-size: 82px; font-weight: 500; line-height: .9; letter-spacing: -5px; }
+.energy-stat p { margin-top: 18px; color: var(--secondary); font-size: 14px; }
+.energy-copy h2 { max-width: 560px; }
+.energy-copy > p { max-width: 650px; margin-top: 18px; color: var(--secondary); font-size: 14px; line-height: 1.7; }
+.energy-copy .study-boundary { color: var(--secondary); }
+.atlas-link { display: inline-flex; gap: 14px; align-items: center; min-height: 44px; margin-top: 18px; color: var(--accent); font-size: 13px; font-weight: 600; text-underline-offset: 3px; }
+
+.section-heading { max-width: 760px; }
+.section-heading h2 { margin-top: 10px; }
+.comparison-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 28px; }
+.comparison-grid article { min-height: 220px; padding: 24px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); }
+.comparison-grid article > span { color: var(--accent); font-size: 11px; font-weight: 700; letter-spacing: .8px; text-transform: uppercase; }
+.comparison-grid h3 { margin-top: 24px; font-family: var(--display); font-size: 23px; font-weight: 500; }
+.comparison-grid p { margin-top: 16px; color: var(--secondary); font-size: 13px; line-height: 1.65; }
+
+.substances-quiz-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 28px; }
+.substances-quiz-grid article { display: flex; flex-direction: column; min-height: 330px; padding: 24px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
+.substances-quiz-grid article > div { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 24px; }
+.substances-quiz-grid button { min-height: 46px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 4px; background: var(--surface); text-align: center; font-size: 12px; }
+.substances-quiz-grid button:hover, .substances-quiz-grid button[aria-pressed='true'] { border-color: var(--accent); }
+.substances-quiz-grid button.is-correct { background: #f0f4ff; color: var(--accent); font-weight: 700; }
+.substances-quiz-grid button.is-incorrect { border-style: dashed; }
+.substances-quiz-grid article > p { margin-top: auto; padding-top: 22px; color: var(--secondary); font-size: 12px; line-height: 1.55; }
+.substances-quiz-grid article > p[data-result='correct'] { color: var(--accent); font-weight: 600; }
+
+.substances-action { display: grid; grid-template-columns: .7fr 1.3fr; gap: 48px; padding: 44px; border-radius: 8px; background: var(--accent); color: var(--surface); }
+.substances-action .eyebrow { color: var(--line); }
+.substances-action h2 { margin-top: 10px; }
+.substances-action ol { display: grid; gap: 14px; margin: 0; padding: 0; list-style: none; }
+.substances-action li { display: flex; gap: 16px; align-items: flex-start; padding-bottom: 14px; border-bottom: 1px solid #ffffff4d; }
+.substances-action li:last-child { padding-bottom: 0; border-bottom: 0; }
+.substances-action li span { display: grid; place-items: center; flex: 0 0 30px; height: 30px; border-radius: 50%; background: var(--surface); color: var(--accent); font-weight: 700; }
+.substances-action li p { color: #eef2ff; font-size: 12px; line-height: 1.6; }
+
+@media (max-width: 900px) {
+  .substances-hero, .caffeine-clock, .energy-section, .substances-action { grid-template-columns: 1fr; }
+  .six-hour-stat, .energy-stat { min-height: 250px; }
+  .comparison-grid, .substances-quiz-grid { grid-template-columns: 1fr; }
+  .substances-quiz-grid article { min-height: 0; }
+}
+
+@media (max-width: 760px) {
+  .substances-main { width: calc(100% - 32px); padding-block: 36px 52px; }
+  .substances-main section + section { margin-top: 52px; }
+  .substances-page .masthead-inner { min-height: 72px; }
+  .substances-hero { gap: 24px; }
+  .substances-hero h1 { font-size: 43px; letter-spacing: -2.2px; }
+  .substances-lede { font-size: 15px; }
+  .six-hour-stat, .caffeine-clock, .alcohol-clock, .energy-stat, .substances-action { padding: 24px; }
+  .night-track { grid-template-columns: 1fr; }
+  .night-half + .night-half { border-left: 0; border-top: 1px solid var(--secondary); }
+  .time-scale span:nth-child(even) { display: none; }
+}

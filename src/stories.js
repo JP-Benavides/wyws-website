@@ -1,11 +1,13 @@
 import { researchStories } from './research-stories.js';
 import { countryResearchStories } from './country-research-stories.js';
 import { southAmericaStories } from './south-america-stories.js';
+import { substanceStories } from './substance-stories.js';
 
 export const topics = [
   { id: 'duration', label: 'Sleep duration & quality' },
   { id: 'family', label: 'Family & culture' },
   { id: 'schedules', label: 'Schedules & inequality' },
+  { id: 'substances', label: 'Substances & sleep' },
   { id: 'climate', label: 'Climate' },
 ];
 
@@ -310,6 +312,7 @@ export const stories = [
   ...researchStories,
   ...countryResearchStories,
   ...southAmericaStories,
+  ...substanceStories,
 ];
 
 export const globalStory = {

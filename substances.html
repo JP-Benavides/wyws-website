@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f7f8fa">
+    <meta name="description" content="Learn how caffeine, alcohol, and energy drinks affect sleep timing, sleep pressure, and sleep architecture.">
+    <title>Caffeine, Alcohol &amp; Sleep — Sleep Atlas</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%2328251f' stroke='%23bc9253'/%3E%3Cpath d='M18 7.5a9 9 0 1 0 6.4 12.7A8.4 8.4 0 0 1 18 7.5Z' fill='%23edbc70'/%3E%3Cpath d='M23 8v6m-3-3h6' stroke='%23edbc70' stroke-linecap='round'/%3E%3C/svg%3E">
+    <link rel="stylesheet" href="./src/styles.css">
+    <link rel="stylesheet" href="./src/substances.css">
+    <script type="module" src="./src/substances.js"></script>
+  </head>
+  <body class="substances-page">
+    <a class="skip-link" href="#substances-main">Skip to caffeine and alcohol information</a>
+
+    <header class="masthead">
+      <div class="masthead-inner page-width">
+        <a class="wordmark" href="./" aria-label="Sleep Atlas home"><span class="brand-symbol" aria-hidden="true">s<span>·</span></span><span>sleep<span class="wordmark-light">atlas</span></span></a>
+        <nav class="main-nav" aria-label="Main navigation">
+          <a href="./">Explore</a>
+          <a href="./?mode=play">Play</a>
+          <a href="./drowsy-driving.html">Safety</a>
+          <a href="./substances.html" aria-current="page">Substances</a>
+        </nav>
+        <span class="header-caption">A different way to see sleep.</span>
+      </div>
+    </header>
+
+    <main id="substances-main" class="page-width substances-main">
+      <section class="substances-hero" aria-labelledby="substances-title">
+        <div>
+          <p class="eyebrow">CAFFEINE, ALCOHOL &amp; SLEEP</p>
+          <h1 id="substances-title">What you consume changes the night.</h1>
+          <p class="substances-lede">Feeling alert now does not mean sleep pressure disappeared. Caffeine can delay and shorten sleep, while alcohol can make sleep begin faster but become more disrupted later.</p>
+        </div>
+        <div class="six-hour-stat">
+          <span class="eyebrow">CAFFEINE TIMING</span>
+          <strong>6 hours</strong>
+          <p>A 400 mg dose still disrupted sleep when taken six hours before bedtime.</p>
+          <small>Drake et al., randomized home-sleep study</small>
+        </div>
+      </section>
+
+      <section class="caffeine-clock" aria-labelledby="caffeine-title">
+        <div class="clock-copy">
+          <p class="eyebrow">CLOCK ONE · CAFFEINE</p>
+          <h2 id="caffeine-title">Work backward from bedtime.</h2>
+          <p>The study tested 400 mg of caffeine at bedtime, three hours before bed, and six hours before bed. Every timing condition significantly disrupted sleep compared with placebo.</p>
+          <div class="study-boundary"><strong>What this does not mean:</strong> every small coffee has the same effect. Dose, metabolism, medications, sensitivity, and habitual use can change the response.</div>
+        </div>
+        <div class="cutoff-tool" aria-labelledby="cutoff-title">
+          <div class="tool-heading">
+            <div><span class="eyebrow">PLAN A CUTOFF</span><h3 id="cutoff-title">Choose your bedtime</h3></div>
+            <output id="bedtime-output" for="bedtime-range">12 AM</output>
+          </div>
+          <input id="bedtime-range" type="range" min="22" max="26" value="24" step="1" aria-describedby="cutoff-note">
+          <div class="time-scale" aria-hidden="true"><span>10 PM</span><span>11 PM</span><span>12 AM</span><span>1 AM</span><span>2 AM</span></div>
+          <div class="cutoff-result">
+            <span>Six-hour cutoff</span>
+            <strong id="cutoff-output">6 PM</strong>
+          </div>
+          <p id="cutoff-note">This applies the study’s minimum six-hour interval for substantial caffeine. It is an educational planning aid, not a personalized medical recommendation.</p>
+        </div>
+      </section>
+
+      <section class="alcohol-clock" aria-labelledby="alcohol-title">
+        <div class="alcohol-heading">
+          <p class="eyebrow">CLOCK TWO · ALCOHOL</p>
+          <h2 id="alcohol-title">Faster sleep onset is not better sleep.</h2>
+          <p>A review of controlled studies found that alcohol changes the beginning and end of the night differently.</p>
+        </div>
+        <div class="night-track" aria-label="Alcohol effects across the first and second halves of the night">
+          <div class="night-half first-half">
+            <div class="night-time"><span>BEDTIME</span><span>FIRST HALF</span></div>
+            <strong>Sleep may begin faster.</strong>
+            <ul>
+              <li>Shorter sleep-onset latency</li>
+              <li>More consolidated early sleep</li>
+              <li>More slow-wave sleep in many studies</li>
+            </ul>
+          </div>
+          <div class="night-half second-half">
+            <div class="night-time"><span>MID-NIGHT</span><span>MORNING</span></div>
+            <strong>Sleep becomes more disrupted.</strong>
+            <ul>
+              <li>More disruption later in the night</li>
+              <li>The first REM period is delayed</li>
+              <li>Moderate and high doses often reduce total-night REM</li>
+            </ul>
+          </div>
+        </div>
+        <p class="dose-note">The REM effects vary with dose. The review did not find one identical response at every alcohol level.</p>
+      </section>
+
+      <section class="energy-section" aria-labelledby="energy-title">
+        <div class="energy-stat">
+          <span class="eyebrow">ICELAND · AGES 17–18</span>
+          <strong>57%</strong>
+          <p>reported consuming energy drinks</p>
+        </div>
+        <div class="energy-copy">
+          <h2 id="energy-title">Timing mattered in the student survey.</h2>
+          <p>Energy-drink consumers were more likely to report sleeping six hours or less. Short sleep was especially common among students consuming energy drinks after 3 PM.</p>
+          <p class="study-boundary"><strong>Study limit:</strong> the online questionnaire included 171 students and was cross-sectional. It identifies an association, not proof that energy drinks caused short sleep.</p>
+          <a class="atlas-link" href="./">Find Iceland in Explore <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
+
+      <section class="substance-comparison" aria-labelledby="comparison-title">
+        <div class="section-heading">
+          <p class="eyebrow">THREE DIFFERENT MECHANISMS</p>
+          <h2 id="comparison-title">Do not treat every substance effect as the same.</h2>
+        </div>
+        <div class="comparison-grid">
+          <article><span>Caffeine</span><h3>Blocks adenosine’s effects</h3><p>It can reduce perceived sleepiness while sleep pressure continues to accumulate.</p></article>
+          <article><span>Alcohol</span><h3>Sedates, then disrupts</h3><p>It may shorten sleep latency without improving the quality of the whole night.</p></article>
+          <article><span>Energy drinks</span><h3>Combine caffeine with context</h3><p>Dose, timing, study demands, gaming, and other habits can all shape use and sleep.</p></article>
+        </div>
+      </section>
+
+      <section class="substances-quiz" aria-labelledby="substances-quiz-title">
+        <div class="section-heading">
+          <p class="eyebrow">MYTH CHECK</p>
+          <h2 id="substances-quiz-title">Which claims hold up?</h2>
+        </div>
+        <div class="substances-quiz-grid">
+          <article data-question>
+            <h3>“Alcohol improves sleep because it helps me fall asleep.”</h3>
+            <div role="group" aria-label="Alcohol and sleep answer choices">
+              <button type="button" data-correct="false" data-feedback="Falling asleep faster does not describe the rest of the night. Alcohol increases later disruption.">True</button>
+              <button type="button" data-correct="true" data-feedback="Correct. Alcohol may shorten sleep latency while disrupting the second half of sleep.">False</button>
+            </div>
+            <p data-feedback aria-live="polite">Choose an answer.</p>
+          </article>
+          <article data-question>
+            <h3>“Caffeine repays sleep debt by removing adenosine.”</h3>
+            <div role="group" aria-label="Caffeine and sleep debt answer choices">
+              <button type="button" data-correct="false" data-feedback="Caffeine blocks adenosine receptors temporarily; it does not remove accumulated sleep pressure.">True</button>
+              <button type="button" data-correct="true" data-feedback="Correct. The underlying sleep pressure remains even when sleepiness feels weaker.">False</button>
+            </div>
+            <p data-feedback aria-live="polite">Choose an answer.</p>
+          </article>
+          <article data-question>
+            <h3>“The same caffeine cutoff works for everyone.”</h3>
+            <div role="group" aria-label="Caffeine cutoff answer choices">
+              <button type="button" data-correct="false" data-feedback="Dose, bedtime, metabolism, medication, sensitivity, and habitual use can change the effect.">True</button>
+              <button type="button" data-correct="true" data-feedback="Correct. Six hours is a useful evidence-based minimum for substantial caffeine, not a universal guarantee.">False</button>
+            </div>
+            <p data-feedback aria-live="polite">Choose an answer.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="substances-action" aria-labelledby="action-title">
+        <div>
+          <p class="eyebrow">A PRACTICAL STUDENT PLAN</p>
+          <h2 id="action-title">Track the timing, not just the drink.</h2>
+        </div>
+        <ol>
+          <li><span>1</span><p>Count caffeine from coffee, tea, soda, energy drinks, chocolate, and medications.</p></li>
+          <li><span>2</span><p>Leave at least six hours between substantial caffeine and planned bedtime; use more time if you remain sensitive.</p></li>
+          <li><span>3</span><p>Do not use alcohol as a sleep aid or combine alcohol, sleep deprivation, and driving.</p></li>
+          <li><span>4</span><p>Compare SOL, WASO, total sleep time, and next-day alertness on use and non-use days.</p></li>
+        </ol>
+      </section>
+    </main>
+
+    <footer class="site-sources page-width" aria-label="Sources">
+      <p>Sources:</p>
+      <p><cite><a href="https://doi.org/10.5664/jcsm.3170">Caffeine Effects on Sleep Taken 0, 3, or 6 Hours Before Going to Bed</a></cite> — Drake et al. (2013)</p>
+      <p><cite><a href="https://doi.org/10.1111/acer.12006">Alcohol and Sleep I: Effects on Normal Sleep</a></cite> — Ebrahim et al. (2013)</p>
+      <p><cite><a href="https://doi.org/10.29219/fnr.v70.12190">Energy drink consumption, sleep behavior, and food choices of Icelandic adolescents</a></cite> — Stefansdottir et al. (2026)</p>
+      <p><cite>Sleep Hygiene</cite> (WYWS Class Slides)</p>
+      <p>This page provides public education. It does not diagnose substance-use or sleep disorders and does not replace individual medical advice.</p>
+    </footer>
+  </body>
+</html>

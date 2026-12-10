@@ -10,6 +10,7 @@ export default defineConfig({
       input: {
         main: resolve(root, 'index.html'),
         drowsyDriving: resolve(root, 'drowsy-driving.html'),
+        substances: resolve(root, 'substances.html'),
       },
     },
   },
