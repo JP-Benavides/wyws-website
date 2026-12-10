@@ -86,6 +86,9 @@ h1 { font-family: var(--display); font-size: clamp(32px, 3.4vw, 48px); line-heig
 .submission-note { color: var(--secondary); font-size: 11px; line-height: 1.55; margin-top: 12px; }
 .game-map-shell { min-width: 0; position: relative; display: flex; flex-direction: column; background: var(--ocean); }
 .map-topline, .map-bottomline { display: flex; align-items: center; justify-content: space-between; gap: 12px; color: var(--secondary); font-size: 11px; padding: 20px 24px; }
+.map-topline-actions { display: flex; align-items: center; gap: 20px; }
+.map-topline-actions button { min-height: 44px; padding: 0 12px; border: 1px solid var(--line); border-radius: 4px; background: var(--surface); color: var(--text); font-size: 12px; }
+.map-topline-actions button:hover { border-color: var(--accent); color: var(--accent); }
 .map-topline > span:first-child { display: flex; align-items: center; gap: 8px; letter-spacing: 1.4px; font-weight: 600; }
 .live-dot { height: 6px; width: 6px; border-radius: 50%; background: var(--accent); }
 .guess-map { flex: 1; width: 100%; min-height: 360px; position: relative; touch-action: none; cursor: crosshair; outline-offset: -5px; }
@@ -228,8 +231,13 @@ dialog .primary-button { margin-top: 24px; }
   .clue-text { font-size: 22px; line-height: 1.35; letter-spacing: -.5px; }
   .clue-footnote { display: none; }
   .game-map-shell { order: 3; border-inline: 1px solid var(--line); }
-  .map-topline { font-size: 9px; padding: 16px; }
-  .map-topline > span:first-child { letter-spacing: 1px; }
+  .map-topline { font-size: 9px; padding: 8px 12px; }
+  .map-topline-actions { gap: 8px; }
+  .map-topline-actions button { font-size: 11px; }
+  .map-topline-actions { display: flex; align-items: center; gap: 20px; }
+.map-topline-actions button { min-height: 44px; padding: 0 12px; border: 1px solid var(--line); border-radius: 4px; background: var(--surface); color: var(--text); font-size: 12px; }
+.map-topline-actions button:hover { border-color: var(--accent); color: var(--accent); }
+.map-topline > span:first-child { letter-spacing: 1px; }
   .guess-map { min-height: 260px; }
   .game-map-controls { bottom: 46px; right: 12px; }
   .map-bottomline { padding: 12px 16px; font-size: 9px; }

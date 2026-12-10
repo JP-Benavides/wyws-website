@@ -54,7 +54,7 @@
                 <button type="button" class="primary-button" id="start-game">Play</button>
               </div>
             </div>
-            <div class="map-topline"><span>World map</span><span id="map-state-label">Place your guess</span></div>
+            <div class="map-topline"><span>World map</span><span class="map-topline-actions"><span id="map-state-label">Place your guess</span><button type="button" id="how-to-play">How to play</button></span></div>
             <div id="guess-map" class="guess-map" tabindex="0" role="region" aria-label="World map for placing your guess" aria-describedby="keyboard-help">
               <div class="map-message" id="map-message" role="status"><span class="loading-mark" aria-hidden="true"></span><p>Loading the world map…</p><button type="button" class="secondary-button" id="retry-map" hidden>Try again</button></div>
             </div>
@@ -64,7 +64,7 @@
             <div class="map-bottomline"><span id="keyboard-help">Tap to pin · Drag to explore · + / − to zoom</span><span class="map-scale">180° W <span>to</span> 180° E</span></div>
           </div>
         </div>
-        <div class="game-footer"><p>A pin inside the country earns 5,000 points. Otherwise, your score depends on distance.</p><button type="button" id="how-to-play">How to play</button></div>
+        <div class="game-footer"></div>
       </section>
       <section id="explore" class="atlas" aria-labelledby="atlas-title" tabindex="-1">
         <h1 id="atlas-title" class="visually-hidden">Sleep Around the World · interactive atlas</h1>
