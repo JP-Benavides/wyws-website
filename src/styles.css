@@ -54,9 +54,9 @@ a { color: inherit; }
 .brand-symbol { display: grid; place-content: center; position: relative; width: 36px; height: 36px; color: white; background: var(--accent); border-radius: 8px; font-size: 29px; line-height: 1; }
 .brand-symbol span { position: absolute; right: 4px; top: 0; font-size: 25px; }
 .main-nav { display: flex; align-self: stretch; gap: 24px; }
-.main-nav button { background: none; min-width: 54px; border-bottom: 3px solid transparent; padding: 3px 0 0; font-size: var(--type-small); color: var(--secondary); }
-.main-nav button[aria-pressed='true'] { color: var(--accent); border-bottom-color: var(--accent); font-weight: 700; }
-.main-nav button:hover { color: var(--accent); }
+.main-nav button, .main-nav a { display: grid; place-items: center; background: none; min-width: 54px; border-bottom: 3px solid transparent; padding: 3px 0 0; color: var(--secondary); font-size: var(--type-small); text-decoration: none; }
+.main-nav button[aria-pressed='true'], .main-nav a[aria-current='page'] { color: var(--accent); border-bottom-color: var(--accent); font-weight: 700; }
+.main-nav button:hover, .main-nav a:hover { color: var(--accent); }
 .header-caption { margin-left: auto; color: var(--secondary); font-size: var(--type-small); }
 .game-heading { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; padding: 48px 0 32px; }
 .eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 1.6px; line-height: 1.5; color: var(--secondary); }
@@ -208,7 +208,7 @@ dialog .primary-button { margin-top: 24px; }
   .wordmark { font-size: 21px; gap: 8px; }
   .brand-symbol { width: 32px; height: 32px; }
   .main-nav { gap: 16px; }
-  .main-nav button { min-width: 44px; }
+  .main-nav button, .main-nav a { min-width: 44px; }
   .game-heading { padding: 28px 0 24px; gap: 12px; align-items: flex-start; }
   h1 { font-size: 32px; letter-spacing: -1.3px; margin-top: 8px; }
   .eyebrow { font-size: 10px; letter-spacing: 1.2px; }

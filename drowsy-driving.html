@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f7f8fa">
+    <meta name="description" content="Learn how drowsiness affects driving, when crashes happen, and what to do before fatigue becomes a hazard.">
+    <title>Drowsy Driving — Sleep Atlas</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%2328251f' stroke='%23bc9253'/%3E%3Cpath d='M18 7.5a9 9 0 1 0 6.4 12.7A8.4 8.4 0 0 1 18 7.5Z' fill='%23edbc70'/%3E%3Cpath d='M23 8v6m-3-3h6' stroke='%23edbc70' stroke-linecap='round'/%3E%3C/svg%3E">
+    <link rel="stylesheet" href="./src/styles.css">
+    <link rel="stylesheet" href="./src/safety.css">
+    <script type="module" src="./src/drowsy-driving.js"></script>
+  </head>
+  <body class="safety-page">
+    <a class="skip-link" href="#safety-main">Skip to drowsy-driving information</a>
+
+    <header class="masthead">
+      <div class="masthead-inner page-width">
+        <a class="wordmark" href="./" aria-label="Sleep Atlas home"><span class="brand-symbol" aria-hidden="true">s<span>·</span></span><span>sleep<span class="wordmark-light">atlas</span></span></a>
+        <nav class="main-nav" aria-label="Main navigation">
+          <a href="./">Explore</a>
+          <a href="./?mode=play">Play</a>
+          <a href="./drowsy-driving.html" aria-current="page">Safety</a>
+        </nav>
+        <span class="header-caption">A different way to see sleep.</span>
+      </div>
+    </header>
+
+    <main id="safety-main" class="page-width safety-main">
+      <section class="safety-hero" aria-labelledby="safety-title">
+        <div class="safety-hero-copy">
+          <p class="eyebrow">DROWSY DRIVING</p>
+          <h1 id="safety-title">Sleepiness changes how you drive.</h1>
+          <p class="safety-lede">A tired driver can lose awareness for only a few seconds and still travel the length of a football field. Drowsiness is a safety risk, not just an uncomfortable feeling.</p>
+        </div>
+        <div class="fatality-stat" aria-label="644 deaths from drowsy-driving-related crashes in 2024">
+          <strong>644</strong>
+          <span>deaths from drowsy-driving-related crashes in 2024</span>
+          <small>National Highway Traffic Safety Administration</small>
+        </div>
+      </section>
+
+      <section class="safety-data" aria-labelledby="scope-title">
+        <div class="section-heading">
+          <p class="eyebrow">THE REPORTED TOLL</p>
+          <h2 id="scope-title">The official count is an underestimate.</h2>
+          <p>NHTSA explains that crash investigators cannot always identify drowsiness conclusively. Police reports capture only part of the problem.</p>
+        </div>
+        <div class="stat-grid">
+          <article class="stat-card"><strong>91,000</strong><span>police-reported drowsy-driving crashes estimated in 2017</span></article>
+          <article class="stat-card"><strong>50,000</strong><span>people injured in those estimated crashes</span></article>
+          <article class="stat-card"><strong>≈800</strong><span>deaths in those estimated 2017 crashes</span></article>
+        </div>
+      </section>
+
+      <section class="risk-layout" aria-labelledby="risk-title">
+        <div class="risk-clock">
+          <div class="clock-face" aria-hidden="true">
+            <span class="clock-label clock-midnight">12 AM</span>
+            <span class="clock-label clock-six">6 AM</span>
+            <span class="clock-label clock-noon">12 PM</span>
+            <span class="clock-label clock-evening">6 PM</span>
+            <span class="risk-arc risk-overnight"></span>
+            <span class="risk-arc risk-afternoon"></span>
+            <span class="clock-center"></span>
+          </div>
+          <p><strong>Peak risk periods</strong><br>Midnight–6 AM and late afternoon</p>
+        </div>
+        <div class="risk-copy">
+          <p class="eyebrow">WHEN AND HOW</p>
+          <h2 id="risk-title">The crash pattern has recognizable warning signs.</h2>
+          <ul class="evidence-list">
+            <li>Drowsy-driving crashes are most frequent overnight and during the late-afternoon circadian dip.</li>
+            <li>They often involve one driver leaving the road at high speed.</li>
+            <li>Investigators may find no evidence of braking.</li>
+            <li>Rural roads and highways appear frequently in reported cases.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="microsleep-section" aria-labelledby="microsleep-title">
+        <div class="section-heading light-heading">
+          <p class="eyebrow">A FOUR-SECOND MICRO-SLEEP</p>
+          <h2 id="microsleep-title">The car keeps moving when awareness stops.</h2>
+          <p>NHTSA warns that a micro-sleep can last four or five seconds. At 55 mph, a vehicle can travel more than 100 yards while its driver is briefly unconscious.</p>
+        </div>
+        <div class="drive-timeline" aria-label="Illustration of distance traveled during a four-second microsleep">
+          <div class="road-line"><span class="road-start"></span><span class="road-car" aria-hidden="true">→</span><span class="road-end"></span></div>
+          <div class="timeline-labels">
+            <span><strong>0 sec</strong>Awareness drops</span>
+            <span><strong>2 sec</strong>Vehicle continues</span>
+            <span><strong>4–5 sec</strong>More than 100 yards</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="quiz-section" aria-labelledby="quiz-title">
+        <div class="section-heading">
+          <p class="eyebrow">CHECK YOUR JUDGMENT</p>
+          <h2 id="quiz-title">What would you do?</h2>
+          <p>Select one answer for each situation. The goal is to recognize when a familiar shortcut does not make driving safe.</p>
+        </div>
+        <div class="quiz-grid">
+          <article class="quiz-card" data-question>
+            <p class="quiz-number">01</p>
+            <h3>You slept four hours, finished studying at 2 AM, and need to get home.</h3>
+            <div class="quiz-options" role="group" aria-label="Late-night drive choices">
+              <button type="button" data-correct="false" data-feedback="Loud music does not restore attention or prevent a micro-sleep.">Drive with loud music</button>
+              <button type="button" data-correct="false" data-feedback="Cold air may feel stimulating, but it does not replace sleep.">Open the windows</button>
+              <button type="button" data-correct="true" data-feedback="Correct. Do not drive; arrange another ride or sleep before leaving.">Arrange another ride</button>
+            </div>
+            <p class="quiz-feedback" data-feedback aria-live="polite">Choose an answer.</p>
+          </article>
+
+          <article class="quiz-card" data-question>
+            <p class="quiz-number">02</p>
+            <h3>How far can a car travel at 55 mph during a four-second micro-sleep?</h3>
+            <div class="quiz-options" role="group" aria-label="Microsleep distance choices">
+              <button type="button" data-correct="false" data-feedback="The distance is much farther than one parking space.">About 20 feet</button>
+              <button type="button" data-correct="false" data-feedback="A four-second micro-sleep covers more than half a football field.">About 50 yards</button>
+              <button type="button" data-correct="true" data-feedback="Correct. NHTSA describes more than 100 yards at 55 mph.">More than 100 yards</button>
+            </div>
+            <p class="quiz-feedback" data-feedback aria-live="polite">Choose an answer.</p>
+          </article>
+
+          <article class="quiz-card" data-question>
+            <p class="quiz-number">03</p>
+            <h3>A severely sleep-deprived driver drinks coffee. Is the driver now safe?</h3>
+            <div class="quiz-options" role="group" aria-label="Coffee and drowsy driving choices">
+              <button type="button" data-correct="false" data-feedback="Caffeine may briefly increase alertness, but micro-sleeps can still occur.">Yes, caffeine restores alertness</button>
+              <button type="button" data-correct="true" data-feedback="Correct. Adequate sleep is the only reliable protection against drowsy driving.">No, sleep is still necessary</button>
+            </div>
+            <p class="quiz-feedback" data-feedback aria-live="polite">Choose an answer.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="policy-section" aria-labelledby="policy-title">
+        <div class="section-heading">
+          <p class="eyebrow">FATIGUE IS A POLICY ISSUE</p>
+          <h2 id="policy-title">Professional driving hours are limited for a reason.</h2>
+          <p>Federal rules for property-carrying commercial drivers create mandatory limits and recovery periods. These are work regulations, not a claim that driving up to the limit is safe for every person.</p>
+        </div>
+        <div class="policy-grid">
+          <article><strong>10 hours</strong><span>off duty before the next driving period</span></article>
+          <article><strong>11 hours</strong><span>maximum driving after that break</span></article>
+          <article><strong>14th hour</strong><span>the driving window cannot extend beyond it</span></article>
+          <article><strong>30 minutes</strong><span>of interruption after eight cumulative driving hours</span></article>
+        </div>
+      </section>
+
+      <section class="action-section" aria-labelledby="action-title">
+        <div>
+          <p class="eyebrow">THE SAFE RESPONSE</p>
+          <h2 id="action-title">Do not negotiate with severe sleepiness.</h2>
+        </div>
+        <div class="action-grid">
+          <article><span>1</span><div><h3>Do not start the drive</h3><p>Arrange another ride, use public transportation, or sleep before leaving.</p></div></article>
+          <article><span>2</span><div><h3>Do not combine alcohol and fatigue</h3><p>NHTSA warns that alcohol interacts with sleepiness to increase drowsiness and impairment.</p></div></article>
+          <article><span>3</span><div><h3>Treat coffee as temporary</h3><p>Coffee followed by a short 20-minute nap may help briefly. It does not repay sleep debt.</p></div></article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-sources page-width" aria-label="Sources">
+      <p>Sources:</p>
+      <p><cite><a href="https://www.nhtsa.gov/risky-driving/drowsy-driving">Drowsy Driving</a></cite> — National Highway Traffic Safety Administration</p>
+      <p><cite><a href="https://www.fmcsa.dot.gov/regulations/hours-service/summary-hours-service-regulations">Summary of Hours of Service Regulations</a></cite> — Federal Motor Carrier Safety Administration</p>
+      <p><cite>Sleep Debt &amp; Effects of Sleep Loss</cite> (WYWS Class Slides)</p>
+      <p>The crash totals are police-reported estimates and likely undercount drowsiness. This page provides public education, not individual medical or legal advice.</p>
+    </footer>
+  </body>
+</html>
