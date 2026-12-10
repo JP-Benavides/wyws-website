@@ -17,7 +17,7 @@ export const researchStories = [
     headline: 'The highest estimated weekday sleep efficiency',
     metric: '87.37%', metricLabel: 'model-estimated weekday sleep efficiency among users',
     context: 'Slovakia had the highest estimated weekday sleep efficiency in the 35-country Oura study, at 87.37%. Japan had the lowest estimate, at 84.16%. The recordings covered 2021.',
-    interpretation: 'Sleep efficiency is the share of time in bed spent asleep. It is a different measure from sleep duration, and this comparison does not mean every user in one country slept better than every user elsewhere.',
+    interpretation: 'Sleep efficiency measures the share of time in bed spent asleep. The country figures are estimates for the Oura users in the study.',
     population,
   },
   {
@@ -33,7 +33,7 @@ export const researchStories = [
     headline: 'The weekend definition changed with the country',
     metric: 'Thu–Fri', metricLabel: 'nights counted as weekends for the 2021 analysis',
     context: 'For the United Arab Emirates, researchers treated Thursday and Friday nights as weekend nights. For the other countries, they used Friday and Saturday nights. UAE users were also among those with the least extra sleep on weekends.',
-    interpretation: 'A country’s calendar matters when comparing workday and weekend sleep. This definition reflects the study period; the UAE changed its weekend at the start of 2022.',
+    interpretation: 'The researchers used the weekend schedule in place during the study. The UAE changed its weekend at the start of 2022.',
     population,
   },
   {
@@ -49,7 +49,7 @@ export const researchStories = [
     headline: 'Weekday sleep duration varied the most',
     metric: 'Most variable', metricLabel: 'point estimate for weekday sleep-duration variability',
     context: 'South Korea had the highest estimated variability in weekday sleep duration in the 35-country Oura study of 2021 recordings. Japan had the next-highest estimate. The measure tracks how much sleep duration changed between weekdays.',
-    interpretation: 'Variability is not the same as average sleep duration. Two people can average the same number of hours while one has a much less consistent schedule.',
+    interpretation: 'Researchers measured how much each person’s sleep duration varied across weekdays, then averaged those values across weeks.',
     population,
   },
 ];

@@ -3,10 +3,10 @@
 export const substanceStories = [
   {
     id: 'iceland', location: 'Iceland', region: 'Northern Europe', topic: 'substances', lat: 64.96, lon: -19.02,
-    headline: 'Energy-drink timing tracked with shorter sleep',
+    headline: 'Energy-drink users reported shorter sleep',
     metric: '57%', metricLabel: 'of surveyed adolescents reported consuming energy drinks',
     context: 'Among students aged 17–18, energy-drink consumers were more likely to report sleeping six hours or less. Short sleep was especially common among students who consumed energy drinks after 3 p.m.',
-    interpretation: 'The results connect both consumption and timing with reported sleep duration. The cross-sectional questionnaire cannot prove that energy drinks caused short sleep, and the 171 participants do not represent every Icelandic adolescent.',
+    interpretation: 'The questionnaire recorded drinking habits and sleep at the same time, so it cannot establish whether energy drinks caused shorter sleep. The sample included 171 students.',
     population: 'An online questionnaire completed by 171 Icelandic students aged 17–18 (64 boys and 107 girls).',
   },
 ];

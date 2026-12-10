@@ -6,7 +6,7 @@ const spainPopulation = 'A cross-sectional sample of 1,278 adults recruited from
 export const countryResearchStories = [
   {
     id: 'croatia', location: 'Croatia', region: 'Southeast Europe', topic: 'schedules', lat: 45.1, lon: 15.2,
-    headline: 'Afternoon school gave every chronotype more room to sleep',
+    headline: 'Students slept longer during afternoon-school weeks',
     metric: '≈9h', metricLabel: 'sleep during afternoon-school weeks across chronotypes',
     context: 'Students alternated weekly between morning and afternoon classes. Evening types slept the least during morning-school weeks, while all chronotype groups slept close to the recommended nine hours during afternoon-school weeks.',
     interpretation: 'The same students faced different time constraints from week to week. The results connect school timing with sleep opportunity, but they rely on self-reported sleep from participating schools.',
@@ -17,7 +17,7 @@ export const countryResearchStories = [
     headline: 'Siestas were common in a Spanish clinical sample',
     metric: '42.4%', metricLabel: 'of participants reported usually taking a siesta',
     context: 'Researchers studied siesta behavior and genetic predisposition in adults recruited from six weight-loss clinics. Just over two in five participants reported usually taking a siesta.',
-    interpretation: 'The study shows that siesta behavior was common in this particular Mediterranean clinical sample. It does not estimate how often everyone in Spain naps, and it does not make siestas automatically healthy or unhealthy.',
+    interpretation: 'The participants came from weight-loss clinics. Their responses do not give a national estimate of napping or establish whether siestas improve health.',
     population: spainPopulation,
   },
 ];

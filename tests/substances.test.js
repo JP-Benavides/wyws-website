@@ -7,7 +7,7 @@ const read = path => readFile(new URL(path, root), 'utf8');
 
 test('substances page presents caffeine, alcohol and energy-drink evidence', async () => {
   const html = await read('substances.html');
-  assert.match(html, /<h1[^>]*>What you consume changes the night\.<\/h1>/);
+  assert.match(html, /<h1[^>]*>Caffeine, alcohol and sleep<\/h1>/);
   assert.match(html, />6 hours</);
   assert.match(html, />57%</);
   assert.match(html, /first REM period is delayed/i);

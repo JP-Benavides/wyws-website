@@ -7,9 +7,9 @@
 
 .substances-hero { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(280px, .65fr); gap: 48px; align-items: stretch; }
 .substances-hero > div:first-child { padding-block: 28px; }
-.substances-hero h1 { max-width: 760px; font-size: clamp(42px, 6vw, 76px); letter-spacing: -3.5px; }
+.substances-hero h1 { max-width: 760px; font-size: clamp(36px, 4vw, 48px); letter-spacing: -1.5px; }
 .substances-lede { max-width: 720px; margin-top: 24px; color: var(--secondary); font-size: 18px; line-height: 1.75; }
-.six-hour-stat { display: flex; flex-direction: column; justify-content: flex-end; min-height: 340px; padding: 32px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
+.six-hour-stat { display: flex; flex-direction: column; justify-content: flex-end; min-height: 260px; padding: 32px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
 .six-hour-stat strong { margin-top: 16px; color: var(--accent); font-family: var(--display); font-size: clamp(58px, 7vw, 88px); font-weight: 500; line-height: .95; letter-spacing: -5px; }
 .six-hour-stat p { margin-top: 20px; font-size: 17px; line-height: 1.5; }
 .six-hour-stat small { margin-top: 16px; color: var(--secondary); font-size: 11px; line-height: 1.5; }
@@ -93,7 +93,7 @@
   .substances-main section + section { margin-top: 52px; }
   .substances-page .masthead-inner { min-height: 72px; }
   .substances-hero { gap: 24px; }
-  .substances-hero h1 { font-size: 43px; letter-spacing: -2.2px; }
+  .substances-hero h1 { font-size: 36px; letter-spacing: -1px; }
   .substances-lede { font-size: 15px; }
   .six-hour-stat, .caffeine-clock, .alcohol-clock, .energy-stat, .substances-action { padding: 24px; }
   .night-track { grid-template-columns: 1fr; }

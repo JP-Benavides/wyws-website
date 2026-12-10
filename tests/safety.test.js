@@ -7,7 +7,7 @@ const read = path => readFile(new URL(path, root), 'utf8');
 
 test('drowsy-driving page presents the key safety evidence and sources', async () => {
   const html = await read('drowsy-driving.html');
-  assert.match(html, /<h1[^>]*>Sleepiness changes how you drive\.<\/h1>/);
+  assert.match(html, /<h1[^>]*>Drowsy driving<\/h1>/);
   assert.match(html, />644</);
   assert.match(html, />91,000</);
   assert.match(html, />50,000</);

@@ -7,9 +7,9 @@
 
 .safety-hero { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(280px, .65fr); gap: 48px; align-items: stretch; }
 .safety-hero-copy { padding-block: 28px; }
-.safety-hero h1 { max-width: 720px; font-size: clamp(42px, 6vw, 76px); letter-spacing: -3.5px; }
+.safety-hero h1 { max-width: 720px; font-size: clamp(36px, 4vw, 48px); letter-spacing: -1.5px; }
 .safety-lede { max-width: 700px; margin-top: 24px; color: var(--secondary); font-size: 18px; line-height: 1.75; }
-.fatality-stat { display: flex; flex-direction: column; justify-content: flex-end; min-height: 340px; padding: 32px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
+.fatality-stat { display: flex; flex-direction: column; justify-content: flex-end; min-height: 260px; padding: 32px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
 .fatality-stat strong { color: var(--accent); font-family: var(--display); font-size: clamp(72px, 9vw, 112px); font-weight: 500; line-height: .9; letter-spacing: -6px; }
 .fatality-stat span { margin-top: 20px; font-size: 18px; line-height: 1.45; }
 .fatality-stat small { margin-top: 16px; color: var(--secondary); font-size: 11px; line-height: 1.5; }
@@ -100,7 +100,7 @@
   .safety-main section + section { margin-top: 52px; }
   .safety-page .masthead-inner { min-height: 72px; }
   .safety-hero { gap: 24px; }
-  .safety-hero h1 { font-size: 43px; letter-spacing: -2.2px; }
+  .safety-hero h1 { font-size: 36px; letter-spacing: -1px; }
   .safety-lede { font-size: 15px; }
   .fatality-stat, .risk-layout, .microsleep-section, .policy-section, .action-section { padding: 24px; }
   .risk-clock { transform: scale(.9); margin-block: -10px; }

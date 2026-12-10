@@ -23,11 +23,11 @@ export const stories = [
     topic: 'duration',
     lat: 36.65,
     lon: 138.19,
-    headline: 'Japan was at the short end of the comparison',
+    headline: 'The shortest sleep time in the comparison',
     metric: '7h 14m',
     metricLabel: 'sleep duration in the comparison',
     context: 'Of the 14 countries compared, Japan had the shortest reported sleep time. Korea was next at 7 hours and 50 minutes.',
-    interpretation: 'The gap between Japan and Australia was 77 minutes. A single cross-country average would hide how far apart the two figures were.',
+    interpretation: 'Respondents in Japan reported 77 minutes less sleep than those in Australia.',
     population: '',
   },
   {
@@ -37,11 +37,11 @@ export const stories = [
     topic: 'duration',
     lat: -24.26,
     lon: 134.36,
-    headline: 'Australia led a tightly grouped set of countries',
+    headline: 'The longest sleep time in the comparison',
     metric: '8h 31m',
     metricLabel: 'sleep duration in the comparison',
     context: 'Australia had the longest reported sleep time. The next figure was 8 hours and 28 minutes for Poland.',
-    interpretation: 'Finland and the United States were just one minute behind Poland. All four countries clustered around eight and a half hours, even with Australia in first place.',
+    interpretation: 'Finland and the United States each recorded 8 hours and 27 minutes. Only four minutes separated the top four countries.',
     population: '',
   },
   {
@@ -120,7 +120,7 @@ export const stories = [
     metric: '43.9%',
     metricLabel: 'of women at the study site reported poor sleep quality',
     context: 'At the Bangladeshi study site, 23.6% of older men rated their sleep poorly. The share among older women was almost twice as high.',
-    interpretation: 'A single percentage for the site would blur a gap of more than 20 percentage points between women and men in the same community.',
+    interpretation: 'The difference between women and men at this site was 20.3 percentage points.',
     population: olderAdultPopulation,
   },
   {
@@ -130,11 +130,11 @@ export const stories = [
     topic: 'duration',
     lat: -15.79,
     lon: -47.88,
-    headline: 'The survey picked up different levels of daytime sleepiness',
+    headline: 'How sleepy respondents felt during the day',
     metric: '11.4%',
     metricLabel: 'of Brazilian respondents were in the “very sleepy” category',
     context: 'Another 22.1% of Brazilian respondents fell in the survey’s “sleepy” category.',
-    interpretation: 'Daytime sleepiness describes how alert someone feels while awake. It answers a different question from how many hours they slept.',
+    interpretation: 'The survey asked about daytime sleepiness. These percentages do not measure hours slept.',
     population: 'Brazilian respondents in a survey that included several countries.',
     additionalFindings: [{
       topic: 'schedules',
@@ -157,7 +157,7 @@ export const stories = [
     metric: '8h 18m',
     metricLabel: 'sleep duration in the comparison',
     context: 'Canada’s figure was three minutes below Mexico’s and six minutes above the figures for Germany and Italy.',
-    interpretation: 'Interpreting a six-minute gap depends on knowing how sleep was measured and who was counted.',
+    interpretation: 'The slides do not give the sample details or recording dates needed to assess these small differences.',
     population: '',
   },
   {
@@ -171,7 +171,7 @@ export const stories = [
     metric: '3–36 mo.',
     metricLabel: 'age groups with later bedtimes in the predominantly Asian study group',
     context: `In the regional comparison, China was part of the predominantly Asian study group. Bedtimes at ages 0–2 months were similar between that group and the group from ${comparisonCountries}. Later bedtimes in the predominantly Asian group appeared in every older age band.`,
-    interpretation: 'How old the children were changed what the comparison showed. Combining babies and toddlers into a single bedtime would hide when the difference appeared.',
+    interpretation: 'The bedtime difference appeared from three months onward; it was absent in the youngest age group.',
     population: familyPopulation,
   },
   {
@@ -185,7 +185,7 @@ export const stories = [
     metric: '11.1%',
     metricLabel: 'of women at the study site reported poor sleep quality',
     context: 'At the Ghanaian site, 8.3% of older men reported poor sleep quality, 2.8 percentage points below the figure among older women.',
-    interpretation: 'The gap was far smaller than at the site in Bangladesh. The difference between women and men varied depending on which community researchers sampled.',
+    interpretation: 'Women and men at this site differed by 2.8 percentage points, compared with 20.3 points at the Bangladesh site.',
     population: olderAdultPopulation,
   },
   {
@@ -199,7 +199,7 @@ export const stories = [
     metric: '8h 21m',
     metricLabel: 'sleep duration in the comparison',
     context: 'Canada was three minutes below Mexico, and the United Kingdom was two minutes above it.',
-    interpretation: 'Similar hours say little about whether people fall asleep at the same time. Two groups can get about as much sleep on very different schedules.',
+    interpretation: 'These figures compare sleep duration. They do not tell us when respondents went to bed.',
     population: '',
   },
   {
@@ -213,7 +213,7 @@ export const stories = [
     metric: '≈13.3h',
     metricLabel: 'average total sleep in the New Zealand survey sample',
     context: 'Parents in the New Zealand sample reported about 1.7 hours more total sleep than parents in the Japanese sample.',
-    interpretation: 'Total sleep includes nights and naps. To see where that extra time came from, you’d need to look at those parts of the day separately.',
+    interpretation: 'Parents reported total sleep, including naps as well as nighttime sleep.',
     population: familyPopulation,
   },
   {
@@ -227,7 +227,7 @@ export const stories = [
     metric: '8h 03m',
     metricLabel: 'sleep duration in the comparison',
     context: 'Sweden came in at 8 hours and 6 minutes, while Japan came in 49 minutes below Norway.',
-    interpretation: 'If you looked only at Norway and Sweden, sleep durations would seem almost identical. Adding Japan widens the range to 52 minutes across just three countries.',
+    interpretation: 'Norway’s reported duration was 49 minutes longer than Japan’s.',
     population: '',
     additionalFindings: [{
       topic: 'duration',
@@ -264,7 +264,7 @@ export const stories = [
     metric: '31.3%',
     metricLabel: 'of women at the study site reported poor sleep quality',
     context: 'At the South African study site, 27.2% of older men reported poor sleep quality. The figures for both women and men were higher than in the Ghanaian site in the same study.',
-    interpretation: 'The two sites give different accounts of how well older adults felt they slept. A figure for one community can miss that variation across communities.',
+    interpretation: 'These figures describe the sampled communities, rather than national rates of poor sleep.',
     population: olderAdultPopulation,
   },
   {
@@ -278,7 +278,7 @@ export const stories = [
     metric: '24–36 mo.',
     metricLabel: 'age band with the fewest naps in both groups of the regional comparison',
     context: `Thailand was part of the predominantly Asian group in the regional comparison. At 24–36 months, children in that group took more naps on average than children in the group from ${comparisonCountries}.`,
-    interpretation: 'Age mattered in both groups. A comparison of nap counts depends on putting children of similar ages side by side.',
+    interpretation: 'Researchers compared children in the same age bands. Both groups took fewer naps as they got older.',
     population: familyPopulation,
   },
   {
@@ -292,7 +292,7 @@ export const stories = [
     metric: '10 a.m.',
     metricLabel: 'the school’s trial start time',
     context: 'The school replaced its 8:50 a.m. start for two years. By the second year, absences fell below the national average, then rose above it after the school returned to 8:50 a.m. Academic performance rose above predicted levels during the trial.',
-    interpretation: 'The same school tried both schedules, so researchers could follow changes in attendance at one site. To see how much more sleep students got, researchers would need to record when they slept.',
+    interpretation: 'The researchers tracked attendance and academic performance at one school. Those outcomes do not tell us how much longer students slept.',
     population: 'Students at one school in England.',
   },
   {
@@ -306,7 +306,7 @@ export const stories = [
     metric: '10,123',
     metricLabel: 'adolescents in the study',
     context: 'Teens in the darkest areas reported the longest weeknight sleep. Teens in areas with more outdoor light reported going to bed later, and higher exposure was more common among teens from lower-income families.',
-    interpretation: 'The survey links weeknight sleep with something outside a teen’s bedroom. Neighborhood lighting is one part of the sleep environment that can differ by family income.',
+    interpretation: 'The survey found an association between neighborhood lighting and sleep. It did not establish that the lighting caused later bedtimes.',
     population: 'Adolescents who participated in a U.S. survey.',
   },
   ...researchStories,
@@ -324,6 +324,6 @@ export const globalStory = {
   metric: '36',
   metricLabel: 'studies in the global review',
   context: 'Researchers found more disruption during hotter months and among older adults and people with lower incomes. They often found a closer link between sleep and the temperature in a bedroom than the temperature outdoors.',
-  interpretation: 'Temperature varies from one home to another. An outdoor reading alone can miss the heat someone experiences while trying to sleep.',
+  interpretation: 'Bedroom temperature can differ from the outdoor reading, especially between homes with different cooling options.',
   population: 'Studies from multiple countries.',
 };

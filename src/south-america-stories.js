@@ -3,7 +3,7 @@
 export const southAmericaStories = [
   {
     id: 'argentina', location: 'Argentina', region: 'South America', topic: 'schedules', lat: -34.6, lon: -64.0,
-    headline: 'Smartphone use tracked with later and shorter sleep',
+    headline: 'Smartphone users slept later and for less time',
     metric: '−22 min', metricLabel: 'actigraphic sleep duration among smartphone users',
     context: 'Researchers followed 100 people in three Indigenous Toba/Qom communities from 2023 to 2025. Smartphone users began sleep 13 minutes later and slept 22 minutes less than non-users. Their dim-light melatonin onset was also 34 minutes later.',
     interpretation: 'The actigraphy and melatonin measurements connect smartphone use with both behavior and circadian timing. This natural experiment describes three Toba/Qom communities during recent digital adoption, not Argentina as a whole.',
@@ -11,10 +11,10 @@ export const southAmericaStories = [
   },
   {
     id: 'chile', location: 'Chile', region: 'South America', topic: 'schedules', lat: -33.4, lon: -71.0,
-    headline: 'Clock changes and daylight pulled crash risk in opposite directions',
+    headline: 'Crashes rose in the week after the clocks moved forward',
     metric: '+6%', metricLabel: 'automobile accidents during the first week after the shift into daylight saving time',
     context: 'An analysis of Chilean automobile accidents from 2002–2018 linked sleep disruption at the spring transition with a 6% first-week increase in crashes. After the return to standard time, crashes fell 3.9% during the first week. Across the full daylight-saving regime, added ambient light was associated with a 2.7% reduction in accidents.',
-    interpretation: 'The study separates the short-term disruption of changing clocks from the longer-term effect of evening light. The findings come from quasi-experimental policy analysis and should not be reduced to “daylight saving time always raises crashes.”',
+    interpretation: 'Researchers estimated the immediate effects of changing clocks separately from the effects of extra evening daylight. The results differed across those time periods.',
     population: 'Chilean automobile-accident records from 2002–2018 analyzed with regression-discontinuity and difference-in-differences methods.',
   },
   {

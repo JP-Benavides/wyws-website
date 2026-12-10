@@ -48,7 +48,7 @@ function storyTopicLabel(story) {
 }
 
 function storyLabel(story) {
-  return `${story.location} — ${storyTopicLabel(story)}`;
+  return `${story.location} · ${storyTopicLabel(story)}`;
 }
 
 function filteredStories() {
@@ -168,7 +168,7 @@ function findingMarkup(finding) {
     ? `<div class="story-detail"><p class="story-scope">${escapeHTML(finding.population)}</p></div>`
     : '';
   const interpretation = finding.interpretation
-    ? `<div class="story-interpretation"><h4>Why it matters</h4><p>${escapeHTML(finding.interpretation)}</p></div>`
+    ? `<div class="story-interpretation"><p>${escapeHTML(finding.interpretation)}</p></div>`
     : '';
   return `
     <div class="story-additional">
@@ -204,7 +204,7 @@ function renderStory() {
     ? `<p class="story-scope">${escapeHTML(story.population)}</p>`
     : '';
   const interpretation = story.interpretation
-    ? `<div class="story-interpretation"><h4>Why it matters</h4><p>${escapeHTML(story.interpretation)}</p></div>`
+    ? `<div class="story-interpretation"><p>${escapeHTML(story.interpretation)}</p></div>`
     : '';
   const additionalFindings = (story.additionalFindings ?? []).map(findingMarkup).join('');
 

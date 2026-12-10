@@ -49,7 +49,7 @@ a { color: inherit; }
 .skip-link:focus { top: 12px; }
 .masthead { background: var(--surface); border-bottom: 1px solid var(--line); }
 .masthead-inner { min-height: 88px; display: flex; align-items: center; gap: 64px; }
-.wordmark { display: flex; gap: 12px; align-items: center; text-decoration: none; font-family: var(--display); font-size: 24px; font-weight: 700; letter-spacing: -1px; min-height: 44px; }
+.wordmark { display: flex; gap: 12px; align-items: center; text-decoration: none; font-family: var(--display); font-size: 22px; font-weight: 500; letter-spacing: -.5px; min-height: 44px; }
 .wordmark-light { font-weight: 400; }
 .brand-symbol { display: grid; place-content: center; position: relative; width: 36px; height: 36px; color: white; background: var(--accent); border-radius: 8px; font-size: 29px; line-height: 1; }
 .brand-symbol span { position: absolute; right: 4px; top: 0; font-size: 25px; }
@@ -59,7 +59,7 @@ a { color: inherit; }
 .main-nav button:hover, .main-nav a:hover { color: var(--accent); }
 .header-caption { margin-left: auto; color: var(--secondary); font-size: var(--type-small); }
 .game-heading { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; padding: 48px 0 32px; }
-.eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 1.6px; line-height: 1.5; color: var(--secondary); }
+.eyebrow { font-size: 13px; font-weight: 600; letter-spacing: 0; line-height: 1.5; color: var(--secondary); }
 h1 { font-family: var(--display); font-size: clamp(32px, 3.4vw, 48px); line-height: 1.12; font-weight: 500; letter-spacing: -2px; margin-top: 12px; }
 .intro { margin-top: 12px; color: var(--secondary); font-size: var(--type-body); }
 .session-score { text-align: right; padding-bottom: 2px; flex-shrink: 0; }
@@ -184,10 +184,11 @@ dialog .primary-button { margin-top: 24px; }
 .story-metric strong { display: block; color: var(--accent); font-family: var(--display); font-size: 36px; font-weight: 500; }
 .story-metric span { font-size: 12px; line-height: 1.6; display: block; }
 .story-finding h4, .story-interpretation h4 { font-size: 14px; line-height: 1.5; margin-bottom: 8px; }
-.story-finding p, .story-interpretation p { font-size: 13px; line-height: 1.7; color: var(--secondary); }
-.story-interpretation, .story-detail { border-top: 1px solid var(--line); margin-top: 20px; padding-top: 20px; }
+.story-finding p, .story-interpretation p { font-size: 14px; line-height: 1.7; color: var(--secondary); }
+.story-detail { border-top: 1px solid var(--line); margin-top: 20px; padding-top: 20px; }
+.story-interpretation { margin-top: 12px; }
 .story-additional { border-top: 2px solid var(--line); margin-top: 24px; padding-top: 24px; }
-.story-finding-topic { color: var(--accent); font-size: 11px; font-weight: 600; letter-spacing: .5px; text-transform: uppercase; }
+.story-finding-topic { color: var(--accent); font-size: 12px; font-weight: 600; }
 .story-additional .story-metric { margin-top: 16px; }
 .list-empty { padding: 24px; font-size: 14px; color: var(--secondary); }
 
@@ -204,15 +205,15 @@ dialog .primary-button { margin-top: 24px; }
 }
 @media (max-width: 760px) {
   .page-width { width: calc(100% - 32px); }
-  .masthead-inner { min-height: 72px; gap: 16px; }
+  .masthead-inner { min-height: 104px; gap: 0; flex-wrap: wrap; padding-top: 8px; }
   .wordmark { font-size: 21px; gap: 8px; }
   .wordmark > span:last-child { display: none; }
   .brand-symbol { width: 32px; height: 32px; }
-  .main-nav { gap: 10px; }
-  .main-nav button, .main-nav a { min-width: 0; padding-inline: 2px; font-size: 11px; }
+  .main-nav { gap: 24px; width: 100%; margin-left: 0; min-height: 48px; }
+  .main-nav button, .main-nav a { min-width: 44px; min-height: 44px; padding-inline: 2px; font-size: 13px; }
   .game-heading { padding: 28px 0 24px; gap: 12px; align-items: flex-start; }
   h1 { font-size: 32px; letter-spacing: -1.3px; margin-top: 8px; }
-  .eyebrow { font-size: 10px; letter-spacing: 1.2px; }
+  .eyebrow { font-size: 12px; letter-spacing: 0; }
   .intro { font-size: 13px; line-height: 1.6; max-width: 220px; margin-top: 8px; }
   .session-score { padding-top: 1px; }
   .session-score strong { font-size: 24px; }
@@ -295,7 +296,7 @@ body[data-mode='play'] .masthead-inner { min-height: 64px; }
 #game-clue .guess-controls { padding-top: 24px; }
 .game-overlay { position: absolute; inset: 0; z-index: 5; display: grid; place-items: center; padding: 32px; overflow-y: auto; background: #17202ab8; color: white; }
 .overlay-content { width: min(440px, 100%); text-align: center; }
-.game-overlay h2 { font-family: var(--display); font-size: 40px; font-weight: 500; letter-spacing: -1.5px; line-height: 1.15; margin: 12px 0 16px; }
+.game-overlay h2 { font-family: var(--display); font-size: 32px; font-weight: 500; letter-spacing: -1.5px; line-height: 1.15; margin: 12px 0 16px; }
 .game-overlay .eyebrow { color: #d8dee7; }
 .game-overlay p { line-height: 1.6; }
 .game-overlay #start-game { width: 180px; min-height: 56px; margin: 28px auto 0; justify-content: center; font-size: 20px; }
@@ -321,7 +322,7 @@ body[data-mode='play'] .masthead-inner { min-height: 64px; }
   #game-clue .clue-text { font-size: 20px; }
   #game[data-phase='active'] .game-map-shell { min-height: 400px; }
   .game-overlay { padding: 24px; }
-  .game-overlay h2 { font-size: 32px; }
+  .game-overlay h2 { font-size: 28px; }
   .game-overlay #result-content { border: 0; padding: 0; background: none; }
   .game-overlay .overlay-story { font-size: 13px; }
 }
@@ -335,6 +336,6 @@ body[data-mode='play'] .masthead-inner { min-height: 64px; }
 }
 .site-sources cite { font-style: normal; }
 
-.site-sources p + p { margin-top: var(--space-2); }
-.site-sources a { display: inline-block; padding-block: var(--space-3); text-underline-offset: 3px; overflow-wrap: anywhere; }
+.site-sources p + p { margin-top: var(--space-4); }
+.site-sources a { padding-block: 10px; text-underline-offset: 3px; overflow-wrap: anywhere; }
 .site-sources a:hover { color: var(--accent); }

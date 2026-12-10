@@ -62,7 +62,7 @@ function renderRound() {
   submit.hidden = false;
   submit.disabled = true;
   $('#map-state-label').textContent = 'Place your guess';
-  $('#pin-status').textContent = 'No pin placed yet';
+  $('#pin-status').textContent = 'Place a pin to guess.';
   const question = session.current;
   const story = storyForQuestion(question);
   const finding = findingForQuestion(question, story);
@@ -232,10 +232,10 @@ submit.addEventListener('click', () => {
     ? `<p class="overlay-population"><strong>Study population:</strong> ${escapeHTML(finding.population)}</p>`
     : '';
   $('#result-content').innerHTML = `
-    <p class="eyebrow">${result.distance === 0 ? 'A PERFECT GUESS' : 'THE ANSWER'}</p>
+    <p class="eyebrow">${result.distance === 0 ? 'Correct' : 'Answer'}</p>
     <h2 class="answer-name">${escapeHTML(story.location)}</h2>
     <div class="result-points">${format(result.score)}<span> / 5,000 pts</span></div>
-    <p class="distance-result">${result.distance === 0 ? 'Inside the country. Right on target.' : `${result.distance < 1 ? 'Less than 1' : format(result.distance)} km from the nearest border.`}</p>
+    <p class="distance-result">${result.distance === 0 ? 'Your pin is inside the country.' : `${result.distance < 1 ? 'Less than 1' : format(result.distance)} km from the nearest border.`}</p>
     <div class="overlay-learning">
       <p class="overlay-story">${escapeHTML(finding.context)}</p>
       <p class="overlay-interpretation"><strong>Why it matters:</strong> ${escapeHTML(finding.interpretation)}</p>

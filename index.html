@@ -3,9 +3,9 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#211f1b">
+    <meta name="theme-color" content="#f7f8fa">
     <meta name="description" content="Explore how sleep varies around the world through an interactive map of sleep duration, family life, schedules, and climate.">
-    <title>Sleep Atlas — Sleep Around the World</title>
+    <title>Sleep Atlas · Sleep Around the World</title>
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%2328251f' stroke='%23bc9253'/%3E%3Cpath d='M18 7.5a9 9 0 1 0 6.4 12.7A8.4 8.4 0 0 1 18 7.5Z' fill='%23edbc70'/%3E%3Cpath d='M23 8v6m-3-3h6' stroke='%23edbc70' stroke-linecap='round'/%3E%3C/svg%3E">
     <link rel="stylesheet" href="./src/styles.css">
     <script type="module" src="./src/main.js"></script>
@@ -15,26 +15,26 @@
 
     <header class="masthead">
       <div class="masthead-inner page-width">
-        <a class="wordmark" href="./" aria-label="Sleep Atlas home"><span class="brand-symbol" aria-hidden="true">s<span>·</span></span><span>sleep<span class="wordmark-light">atlas</span></span></a>
+        <a class="wordmark" href="./" aria-label="Sleep Around the World home">Sleep around the world</a>
         <nav class="main-nav" aria-label="Main navigation">
           <button type="button" data-mode="explore" aria-pressed="true">Explore</button>
           <button type="button" data-mode="play" aria-pressed="false">Play</button>
           <a href="./drowsy-driving.html">Safety</a>
           <a href="./substances.html">Substances</a>
         </nav>
-        <span class="header-caption">A different way to see sleep.</span>
+        <span class="header-caption">WYWS class project</span>
       </div>
     </header>
 
     <main class="page-width">
       <section id="game" data-phase="idle" hidden aria-labelledby="game-title">
         <div class="game-heading">
-          <div><p class="eyebrow">THE SLEEP GEOGRAPHY GAME</p><h1 id="game-title">Where in the world?</h1><p class="intro">One sleep fact. One pin. How close can you get?</p></div>
+          <div><p class="eyebrow">The sleep geography game</p><h1 id="game-title">Guess the country</h1><p class="intro">Read a finding and guess where the study took place.</p></div>
 
         </div>
         <div class="game-layout">
           <aside class="clue-panel" id="game-clue" hidden aria-label="Your challenge">
-            <div class="round-line"><span class="eyebrow" id="round-label">YOUR QUESTION</span><span class="round-status" id="round-status">One shot</span></div>
+            <div class="round-line"><span class="eyebrow" id="round-label">Your clue</span><span class="round-status" id="round-status">One guess</span></div>
             <div id="question-content">
               <p class="clue-category" id="clue-category">Sleep around the world</p>
               <h2 class="clue-text" id="clue-text">Loading your first fact…</h2>
@@ -42,32 +42,32 @@
             </div>
             <div class="guess-controls">
               <p id="pin-status" class="pin-status" role="status">No pin placed yet</p>
-              <button type="button" class="primary-button" id="submit-guess" disabled><span>Lock in guess</span><span aria-hidden="true">↗</span></button>
-              <p class="submission-note" id="submission-note">Move your pin until you’re ready. Just one guess.</p>
+              <button type="button" class="primary-button" id="submit-guess" disabled>Submit guess</button>
+              <p class="submission-note" id="submission-note">You can move your pin before submitting.</p>
             </div>
           </aside>
           <div class="game-map-shell">
             <div id="game-overlay" class="game-overlay" hidden>
               <div class="overlay-content">
-                <div id="game-welcome"><p class="eyebrow">ONE FACT. ONE SHOT.</p><h2>Put your knowledge<br>on the map.</h2><p>Find the country behind a sleep fact.</p></div>
+                <div id="game-welcome"><h2>Where was this study?</h2><p>Read a sleep finding, then mark the country on the map.</p></div>
                 <div id="result-content" hidden aria-live="polite"></div>
                 <button type="button" class="primary-button" id="start-game">Play</button>
               </div>
             </div>
-            <div class="map-topline"><span><span class="live-dot" aria-hidden="true"></span>WORLD MAP</span><span id="map-state-label">Place your guess</span></div>
+            <div class="map-topline"><span>World map</span><span id="map-state-label">Place your guess</span></div>
             <div id="guess-map" class="guess-map" tabindex="0" role="region" aria-label="World map for placing your guess" aria-describedby="keyboard-help">
               <div class="map-message" id="map-message" role="status"><span class="loading-mark" aria-hidden="true"></span><p>Loading the world map…</p><button type="button" class="secondary-button" id="retry-map" hidden>Try again</button></div>
             </div>
             <div class="game-map-controls" role="group" aria-label="Game map zoom">
               <button type="button" id="zoom-in" aria-label="Zoom in">+</button><button type="button" id="zoom-out" aria-label="Zoom out">−</button><button type="button" id="zoom-reset" aria-label="Reset world view">↺</button>
             </div>
-            <div class="map-bottomline"><span id="keyboard-help">Tap to pin · Drag to explore · + / − to zoom</span><span class="map-scale">180° W <span>—</span> 180° E</span></div>
+            <div class="map-bottomline"><span id="keyboard-help">Tap to pin · Drag to explore · + / − to zoom</span><span class="map-scale">180° W <span>to</span> 180° E</span></div>
           </div>
         </div>
-        <div class="game-footer"><p><strong>Close counts.</strong> Up to 5,000 points per location. Inside the country = a perfect guess.</p><button type="button" id="how-to-play">How to play <span aria-hidden="true">↗</span></button></div>
+        <div class="game-footer"><p>A pin inside the country earns 5,000 points. Otherwise, your score depends on distance.</p><button type="button" id="how-to-play">How to play</button></div>
       </section>
       <section id="explore" class="atlas" aria-labelledby="atlas-title" tabindex="-1">
-        <h1 id="atlas-title" class="visually-hidden">Sleep Around the World — interactive atlas</h1>
+        <h1 id="atlas-title" class="visually-hidden">Sleep Around the World · interactive atlas</h1>
         <div class="atlas-toolbar">
           <div class="topic-filters" id="topic-filters" role="group" aria-label="Filter by topic"></div>
           <div class="atlas-actions">
@@ -149,27 +149,27 @@
     <footer class="site-sources page-width" aria-label="Sources">
       <p>Sources:</p>
       <p><cite>The Evolution of Sleep 3: Cultural Differences</cite> (WYWS Class Slides)</p>
-      <p><cite><a href="https://doi.org/10.1016/j.sleep.2023.08.010">Country differences in nocturnal sleep variability: Observations from a large-scale, long-term sleep wearable study</a></cite> — Willoughby et al. (2023)</p>
-      <p><cite><a href="https://doi.org/10.3109/07420528.2013.821128">Morningness-eveningness and sleep patterns of adolescents attending school in two rotating shifts</a></cite> — Košćec et al. (2014)</p>
-      <p><cite><a href="https://doi.org/10.1002/oby.24173">Siesta behavior and genetics interact to influence obesity risk</a></cite> — Rodríguez-Martín et al. (2025)</p>
-      <p><cite><a href="https://doi.org/10.1016/j.sleh.2022.04.002">Multiple positive outcomes of a later school starting time for adolescents</a></cite> — de Araújo et al. (2022)</p>
-      <p><cite><a href="https://doi.org/10.2147/NSS.S437958">The Impact of Delayed School Start Times During COVID-19 on Academic Performance</a></cite> — Alfonsi et al. (2023)</p>
-      <p><cite><a href="https://doi.org/10.1080/07420528.2020.1845191">Sleep in the land of the midnight sun and polar night: The Tromsø study</a></cite> — Sivertsen et al. (2021)</p>
-      <p><cite><a href="https://doi.org/10.1093/sleep/zsag039">Smartphone use is associated with later and shorter actigraphic sleep, and circadian clock delays in an indigenous Toba/Qom community</a></cite> — Trebucq et al. (2026)</p>
-      <p><cite><a href="https://doi.org/10.1002/hec.4936">Daylight Saving Time and Automobile Accidents: Evidence From Chile</a></cite> — Gillmore (2025)</p>
-      <p><cite><a href="https://doi.org/10.1590/0102-311XES233423">Association between environmental noise exposure and sleep quality in adults living in Medellín, Colombia, 2022</a></cite> — Rojas-Sánchez et al. (2025)</p>
-      <p><cite><a href="https://doi.org/10.3389/fspor.2025.1453404">Association of sleep hygiene knowledge and physical activity with sleep quality in nursing and medical students</a></cite> — Saintila et al. (2025)</p>
-      <p><cite><a href="https://doi.org/10.3390/bs15111553">Psychological and Demographic Predictors of Insomnia Severity: Evidence from a Community Sample in Ecuador</a></cite> — Oleas et al. (2025)</p>
-      <p><cite><a href="https://doi.org/10.29219/fnr.v70.12190">Energy drink consumption, sleep behavior, and food choices of Icelandic adolescents</a></cite> — Stefansdottir et al. (2026)</p>
+      <p><cite><a href="https://doi.org/10.1016/j.sleep.2023.08.010">Country differences in nocturnal sleep variability: Observations from a large-scale, long-term sleep wearable study</a></cite>. Willoughby et al. (2023)</p>
+      <p><cite><a href="https://doi.org/10.3109/07420528.2013.821128">Morningness-eveningness and sleep patterns of adolescents attending school in two rotating shifts</a></cite>. Košćec et al. (2014)</p>
+      <p><cite><a href="https://doi.org/10.1002/oby.24173">Siesta behavior and genetics interact to influence obesity risk</a></cite>. Rodríguez-Martín et al. (2025)</p>
+      <p><cite><a href="https://doi.org/10.1016/j.sleh.2022.04.002">Multiple positive outcomes of a later school starting time for adolescents</a></cite>. de Araújo et al. (2022)</p>
+      <p><cite><a href="https://doi.org/10.2147/NSS.S437958">The Impact of Delayed School Start Times During COVID-19 on Academic Performance</a></cite>. Alfonsi et al. (2023)</p>
+      <p><cite><a href="https://doi.org/10.1080/07420528.2020.1845191">Sleep in the land of the midnight sun and polar night: The Tromsø study</a></cite>. Sivertsen et al. (2021)</p>
+      <p><cite><a href="https://doi.org/10.1093/sleep/zsag039">Smartphone use is associated with later and shorter actigraphic sleep, and circadian clock delays in an indigenous Toba/Qom community</a></cite>. Trebucq et al. (2026)</p>
+      <p><cite><a href="https://doi.org/10.1002/hec.4936">Daylight Saving Time and Automobile Accidents: Evidence From Chile</a></cite>. Gillmore (2025)</p>
+      <p><cite><a href="https://doi.org/10.1590/0102-311XES233423">Association between environmental noise exposure and sleep quality in adults living in Medellín, Colombia, 2022</a></cite>. Rojas-Sánchez et al. (2025)</p>
+      <p><cite><a href="https://doi.org/10.3389/fspor.2025.1453404">Association of sleep hygiene knowledge and physical activity with sleep quality in nursing and medical students</a></cite>. Saintila et al. (2025)</p>
+      <p><cite><a href="https://doi.org/10.3390/bs15111553">Psychological and Demographic Predictors of Insomnia Severity: Evidence from a Community Sample in Ecuador</a></cite>. Oleas et al. (2025)</p>
+      <p><cite><a href="https://doi.org/10.29219/fnr.v70.12190">Energy drink consumption, sleep behavior, and food choices of Icelandic adolescents</a></cite>. Stefansdottir et al. (2026)</p>
     </footer>
     <dialog id="rules-dialog" aria-labelledby="rules-title">
-      <div class="dialog-top"><p class="eyebrow">THE RULES</p><button type="button" class="icon-button" id="close-rules" aria-label="Close rules">×</button></div>
-      <h2 id="rules-title">A little knowledge.<br>A good sense of direction.</h2>
-      <ol><li>Read one fact about sleep in an unnamed country.</li><li>Tap the map to place a pin. You can move it before submitting.</li><li>Lock in your only guess. The closer you are, the more points you earn.</li></ol>
+      <div class="dialog-top"><p class="eyebrow">The rules</p><button type="button" class="icon-button" id="close-rules" aria-label="Close rules">×</button></div>
+      <h2 id="rules-title">How to play</h2>
+      <ol><li>Read one fact about sleep in an unnamed country.</li><li>Tap the map to place a pin. You can move it before submitting.</li><li>Submit your guess to see the answer and your score.</li></ol>
       <p>Inside the right country earns 5,000 points. Outside it, points decrease with distance to its nearest mapped border. Distances are approximate, using the simplified borders shown.</p>
-      <p><strong>Keyboard:</strong> Tab to the map, then use arrow keys to place and move your pin. Hold Shift for smaller moves. Use + and − to zoom. Tab to “Lock in guess” to submit.</p>
-      <p>Each game is one randomly selected question from the sleep facts in this atlas. Retry starts a new question. Explore contains the full stories, including regional and worldwide findings.</p>
-      <button type="button" class="primary-button" id="start-playing">Let’s play <span aria-hidden="true">→</span></button>
+      <p><strong>Keyboard:</strong> Tab to the map, then use arrow keys to place and move your pin. Hold Shift for smaller moves. Use + and − to zoom. Tab to “Submit guess” to submit.</p>
+      <p>You get one guess per question. Select Retry for another question, or return to Explore to read the studies.</p>
+      <button type="button" class="primary-button" id="start-playing">Got it</button>
     </dialog>
   </body>
 </html>
