@@ -28,6 +28,9 @@ function svgElement(tag, attributes) {
 const coordinates = ([lon, lat]) => [(lon + 180) / .36, (85 - lat) * 430 / 145];
 const location = ([x, y]) => [Math.max(-180, Math.min(180, x * .36 - 180)), Math.max(-60, Math.min(85, 85 - y * 145 / 430))];
 const format = value => Math.round(value).toLocaleString('en-US');
+const escapeHTML = value => String(value ?? '').replace(/[&<>"']/g, character => ({
+  '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
+})[character]);
 
 function setPhase(value) {
   phase = value;
@@ -213,7 +216,19 @@ submit.addEventListener('click', () => {
   const result = session.submit(guess, countryRings.get(session.current.country) || []);
   if (!result) return;
   const story = stories.find(item => item.id === session.current.id);
-  $('#result-content').innerHTML = `<p class="eyebrow">${result.distance === 0 ? 'A PERFECT GUESS' : 'THE ANSWER'}</p><h2 class="answer-name">${story.location}</h2><div class="result-points">${format(result.score)}<span> / 5,000 pts</span></div><p class="distance-result">${result.distance === 0 ? 'Inside the country. Right on target.' : `${result.distance < 1 ? 'Less than 1' : format(result.distance)} km from the nearest border.`}</p><p class="overlay-story">${story.context}</p>`;
+  const population = story.population
+    ? `<p class="overlay-population"><strong>Study population:</strong> ${escapeHTML(story.population)}</p>`
+    : '';
+  $('#result-content').innerHTML = `
+    <p class="eyebrow">${result.distance === 0 ? 'A PERFECT GUESS' : 'THE ANSWER'}</p>
+    <h2 class="answer-name">${escapeHTML(story.location)}</h2>
+    <div class="result-points">${format(result.score)}<span> / 5,000 pts</span></div>
+    <p class="distance-result">${result.distance === 0 ? 'Inside the country. Right on target.' : `${result.distance < 1 ? 'Less than 1' : format(result.distance)} km from the nearest border.`}</p>
+    <div class="overlay-learning">
+      <p class="overlay-story">${escapeHTML(story.context)}</p>
+      <p class="overlay-interpretation"><strong>Why it matters:</strong> ${escapeHTML(story.interpretation)}</p>
+      ${population}
+    </div>`;
   $('#map-state-label').textContent = 'Guess locked';
   setPhase('result');
   svg.querySelector(`[data-country="${session.current.country}"]`).classList.add('answer-country');

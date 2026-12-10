@@ -3,6 +3,8 @@ import { researchQuestions } from './research-stories.js';
 export const questions = [
   { id: 'japan', country: 'JPN', fact: 'At 7 hours and 14 minutes, people here had the shortest reported sleep time in a comparison of 14 countries.' },
   { id: 'australia', country: 'AUS', fact: 'People here reported 8 hours and 31 minutes of sleep — the longest time in a comparison of 14 countries.' },
+  { id: 'sweden', country: 'SWE', fact: 'People here reported 8 hours and 6 minutes of sleep, just three minutes above neighboring Norway.' },
+  { id: 'poland', country: 'POL', fact: 'At 8 hours and 28 minutes, people here had the second-longest reported sleep time — three minutes behind Australia.' },
   { id: 'bangladesh', country: 'BGD', fact: 'At a study site in this country, 43.9% of older women reported poor sleep quality, compared with 23.6% of older men.' },
   { id: 'brazil', country: 'BRA', fact: 'In a survey across several countries, 11.4% of respondents here were classified as “very sleepy,” with another 22.1% in the “sleepy” category.' },
   { id: 'canada', country: 'CAN', fact: 'People here reported 8 hours and 18 minutes of sleep — three minutes less than in Mexico and six minutes more than in Germany.' },
