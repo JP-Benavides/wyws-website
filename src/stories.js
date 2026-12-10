@@ -1,5 +1,6 @@
 import { researchStories } from './research-stories.js';
 import { countryResearchStories } from './country-research-stories.js';
+import { southAmericaStories } from './south-america-stories.js';
 
 export const topics = [
   { id: 'duration', label: 'Sleep duration & quality' },
@@ -308,6 +309,7 @@ export const stories = [
   },
   ...researchStories,
   ...countryResearchStories,
+  ...southAmericaStories,
 ];
 
 export const globalStory = {
