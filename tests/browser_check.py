@@ -54,6 +54,36 @@ with sync_playwright() as p:
         assert page.locator('#story-panel').bounding_box()['height']>=250
         page.get_by_role('button',name='Global climate story',exact=True).click()
         assert page.locator('#story-heading').inner_text()=='Worldwide'
+    research = [
+        ('finland','Finland',26,64), ('slovakia','Slovakia',19,49),
+        ('india','India',79,22), ('united-arab-emirates','United Arab Emirates',54,24),
+        ('ireland','Ireland',-8,53), ('south-korea','South Korea',128,36),
+    ]
+    for index,(story_id,name,lon,lat) in enumerate(research):
+        research_page=browser.new_page(viewport={'width':1440,'height':1000})
+        research_page.on('pageerror',lambda error: errors.append(str(error)))
+        research_page.goto(URL)
+        assert research_page.locator('#location-count').inner_text()=='21 locations'
+        research_page.get_by_role('button',name='Location list',exact=True).click()
+        research_page.locator(f'.location-button[data-story="{story_id}"]').click()
+        assert research_page.locator('#story-heading').inner_text()==name
+        assert 'not national averages' in research_page.locator('.story-scope').inner_text()
+        assert research_page.locator('.site-sources a').get_attribute('href')=='https://doi.org/10.1016/j.sleep.2023.08.010'
+        research_page.locator('[data-mode="play"]').click()
+        research_page.locator('#start-game').wait_for(state='visible')
+        research_page.evaluate('(value) => { Math.random = () => value; }',(12+index+.1)/18)
+        research_page.locator('#start-game').click()
+        assert '2021' in research_page.locator('#clue-text').inner_text()
+        point=research_page.evaluate("""([lon,lat]) => {
+            const svg=document.querySelector('.game-world'); const p=svg.createSVGPoint();
+            p.x=(lon+180)/.36; p.y=(85-lat)*430/145;
+            const screen=p.matrixTransform(svg.getScreenCTM());return {x:screen.x,y:screen.y};
+        }""",[lon,lat])
+        research_page.mouse.click(point['x'],point['y'])
+        research_page.locator('#submit-guess').click()
+        assert research_page.locator('.answer-name').inner_text()==name
+        assert research_page.locator('.result-points').inner_text().startswith('5,000')
+        research_page.close()
     failed=browser.new_page()
     failed.route('**/world.svg',lambda route: route.abort())
     failed.goto(URL)

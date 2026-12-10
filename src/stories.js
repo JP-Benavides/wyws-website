@@ -1,3 +1,5 @@
+import { researchStories } from './research-stories.js';
+
 export const topics = [
   { id: 'duration', label: 'Sleep duration & quality' },
   { id: 'family', label: 'Family & culture' },
@@ -220,6 +222,7 @@ export const stories = [
     interpretation: 'The survey links weeknight sleep with something outside a teen’s bedroom. Neighborhood lighting is one part of the sleep environment that can differ by family income.',
     population: 'Adolescents who participated in a U.S. survey.',
   },
+  ...researchStories,
 ];
 
 export const globalStory = {

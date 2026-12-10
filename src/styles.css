@@ -326,3 +326,7 @@ body[data-mode='play'] .masthead-inner { min-height: 64px; }
   line-height: 1.6;
 }
 .site-sources cite { font-style: normal; }
+
+.site-sources p + p { margin-top: var(--space-2); }
+.site-sources a { display: inline-block; padding-block: var(--space-3); text-underline-offset: 3px; overflow-wrap: anywhere; }
+.site-sources a:hover { color: var(--accent); }
